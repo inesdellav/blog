@@ -1,11 +1,10 @@
 ---
-title: "Matematica e LLM"
+title: "Matematica e LLM : idee al vento"
 date: "2026-10-24"
 description: "idee al vento"
 ---
-# matematica e LLM: idee al vento
-
-Quando ho saputo della storia che forse OpenAI aveva (forse) risolto le equazioni di Navier Stokes subito ho provato un senso di insofferenza viscerale. Il mio primo pensiero è stato: chissenefrega, la matematica non è per le cose, è per le persone. L'idea che qualcosa di matematico fatto da qualcosa che non fosse una persona potesse essere interessante mi sembrava qualcosa di così filisteo, qualcosa che avrebbe potuto pensare solo qualcuno che ritenesse che la matematica fosse solo una questione di risultati, non di quello che si trova strada facendo.
+## rabbia iniziale
+Quando ho saputo che forse OpenAI aveva (forse) risolto le equazioni di Navier Stokes, ho subito provato un senso di insofferenza viscerale. Il mio primo pensiero è stato: chissenefrega, la matematica non è per le cose, è per le persone. L'idea che qualcosa di matematico fatto da qualcosa che non fosse una persona potesse essere interessante mi sembrava filisteo, qualcosa che avrebbe potuto pensare solo qualcuno che ritenesse che la matematica fosse solo una questione di risultati, non di quello che si trova strada facendo.
 
 Il problema è che pochi sanno che la matematica è un'arte, qualcosa dove conta il processo produttivo, e non una tecnica, cioè qualcosa dove conta il processo. O meglio, la matematica ha elementi sia delle arti sia delle tecniche: il processo È il prodotto, perché ciò che la matematica cerca, più che i risultati, sono le loro dimostrazioni.
 
@@ -20,16 +19,20 @@ Queste ditte che riempiono la comunità matematica di risultati partono infatti 
 Il problema, come ci insegna la matematica, non è partire da presupposti diversi: è non ascoltare chi parte da altri presupposti, non provare a immaginarli. È per questo che parlo di colonizzazione: perché loro stanno cercando di soppiantare con la loro cultura la nostra, senza neppure conoscerla.
 
 ---
-
+## senso di ipocrisia
 Nel frattempo preparando il saggio ho avuto problemi col blog e (disperata dopo aver cercato su internet, e quando ho chiesto a una persona ha chiesto a deepseek per me) ho chiesto a deepseek, sentendomi ipocrita. Poi ho ripensato al fatto che solo qualche mese fa ero molto più incuriosita e ottimista. [ESEMPI? mi è capitato un po' di volte di usare qualche chatbot studiando, tendenzialmente quando dovevo preparare un esame ed ero di corsa. per la tesi però ho fatto praticamente tutto io (ho chiesto solo una spiegazione a Gemini - in cui tra l'altro si è incartato da solo) e questo mi ha dato una certa soddisfazione]
 
-L'uso di LLM non coincide necessariamente con *l'imposizione* degli LLM; noi matematici possiamo appropriarcene per farne un uso consapevole e che possa aiutarci davvero e non sostituirsi a noi nella ricerca. Dopotutto, i matematici storicamente sono stati alla frontiera della tecnologia; allo stesso tempo la lavagna e il gesso non ci abbandonano da secoli. [^1]
+A quel punto mi sono messa a leggere ancora più cose, a discutere con altre persone, in altre parole a lasciarmi un po' attraversare dalle idee di altre persone prima di mettere avanti le mie.
 
-[^1] Lo spiega meglio di me il matematico David Bessis [link]:
-> Mathematicians may look like Luddites, but they rarely are. They love pen and paper, blackboard and chalk, but they jumped on Donald Knuth’s typesetting revolution. A century ago, they chose to rebuild their entire knowledge stack on a new operating system, set theory, that promised massive gains in reliability and scalability. A few decades later, they recognized that there was no real difference between a mathematical proof and a calculation, and set out to build the first computers. Deep learning, with its heavy use of linear algebra and stochastic gradient descent, is a brainchild of mathematics.
+
 
 
 Quello che negli LLM (o meglio *attorno* agli LLM) mi ha fatta passare dalla curiosità al fastidio è stato il fatto di vederli non più come supplemento delle persone, ma come sostituzione. 
+
+L'uso di LLM non coincide necessariamente con *l'imposizione* degli LLM; noi matematici possiamo appropriarcene per farne un uso consapevole e che possa aiutarci davvero e non sostituirsi a noi nella ricerca. Dopotutto, i matematici storicamente sono stati alla frontiera della tecnologia; allo stesso tempo la lavagna e il gesso non ci abbandonano da secoli. Lo spiega meglio di me il matematico David Bessis [link]:
+> Mathematicians may look like Luddites, but they rarely are. They love pen and paper, blackboard and chalk, but they jumped on Donald Knuth’s typesetting revolution. A century ago, they chose to rebuild their entire knowledge stack on a new operating system, set theory, that promised massive gains in reliability and scalability. A few decades later, they recognized that there was no real difference between a mathematical proof and a calculation, and set out to build the first computers. Deep learning, with its heavy use of linear algebra and stochastic gradient descent, is a brainchild of mathematics.
+
+
 
 Siccome parto da un'opinione pessimista, come avete letto sopra, ho molta curiosità per le opinioni più ottimiste; ma il più delle volte
 
@@ -47,8 +50,7 @@ La matematica è e rimane fatta dalle persone per le persone, come dicevo all'in
 
 ha senso dire che esistono *i matematici*? Sono davvero così un monolite, un insieme uniforme?
 i fondi dopotutto non venivano dati in base a chi faceva capire meglio le cose, ma a chi le scopriva per primo (https://proofsandprompts.com/2026/10/23/disgusted-by-ai/)
-è in realtà una forma di ipocrisia della comunità matematica (Bessis)
-; in parte anche perchè i matematici che ricevono più fondi di solito sono quelli che scoprono nuovi risultati, non quelli che spiegano meglio concetti già esistenti. (Non è del tutto condiviso neppure tra i matematici stessi se lo scopo della matematica sia comprenderla oppure raggiungere i risultati; non ha così senso rappresentare i matematici come un monolite.) Questa concezione in realtà
+è in realtà una forma di ipocrisia della comunità matematica (Bessis); in parte anche perchè i matematici che ricevono più fondi di solito sono quelli che scoprono nuovi risultati, non quelli che spiegano meglio concetti già esistenti. (Non è del tutto condiviso neppure tra i matematici stessi se lo scopo della matematica sia comprenderla oppure raggiungere i risultati; non ha così senso rappresentare i matematici come un monolite.) Questa concezione in realtà
 
 la matematica come mezzo espressivo
 >I suspect AI will enable the same transformation that samplers and sequencers enabled in music. The technical barrier to grasp frontier concepts will drop, and brave young mathematicians will deploy unorthodox tactics to survey entire new continents at a pace that will mystify their elders.
@@ -99,6 +101,29 @@ differenze valoriali e culturali, Matilde Marcolli
 la scarsità può esistere, ma in matematica è artificiale
 l'associazione culturale (tossica) tra matematica e genio è ciò che avvicina le ditte di chatbot alla matematica (come modo per mettere in mostra le loro capacità) e allo stesso tempo è ciò che allontana le persone da essa; non saprei spiegarlo meglio, ma non mi sembra una coincidenza.
 
+ci spazzerà via tutti perché è intelligentissimo perché dimostra tutto, così dicono
+ma perché viviamo in un mondo dove essere portati per la matematica = essere intelligentissimi
+(che è un'idea che avvicina le ditte alla matematica e allontana le persone)
 
+altro motivo per cui le ditte perseguono così tanto la matematica:
+i matematici sono early adopter di un sacco di tecnologie;
+storicamente siamo sempre stati alla frontiera (pur rimandendo affezionati alla lavagna col gesso)
 
+come fanno a esserci differenze di opinione così ampie su quello che possono fare gli LLM? (mi sembra abbastanza facile da misurare)
+anche perchè quello che fanno ora != quello che potranno fare in futuro (quello sì che è un'opinione)
+i matematici mi sembrano in una buona posizione per avere un'opinione relativamente realistica, proprio perché sono utilizzatori avanzati
+
+* rabbia ed emozioni assortite
+* più cerco più cambio opinione
+* fede nella potenza del dialogo
+* tutta una serie di opinioni belle che escono dal dialogo: a cosa diamo valore? (come dare più valore alle definizioni, e dunque meno ai teoremi? Bessis) a cosa danno valore discipline leggermente diverse? come far risaltare ancora di più il lato sociale della matematica? come far risaltare il lato artistico della matematica? (una macchina può essere uno strumento di espressione di sè?) cosa succederà ai matematici a inizio carriera? 
+* siamo early adopters e questo è un vantaggio; punto di vista privilegiato (anche perché la matematica ci forma ad essere persone con una grande flessibilità nel ragionamento, pronte a considerare scenari molto diversi tra loro)
+* centauri o centauri inversi? storicamente siamo sempre stati centauri
+* speranza perché posso essere un centauro (l'aspetto sociale della matematica diventa preponderante, ed è un aspetto su cui sono sempre stata forte); provare anche a sentire e a comprendere la tristezza di chi provava il desiderio di approfondire un'unica area, oppure di arrivare primo a un risultato
+* nel mondo della matematica sono entrate le ditte (cosa vuol dire "le ditte"? OpenAi e Anthropic, che vogliono fare pubblicità ai loro modelli): vogliono renderci centauri o centauri inversi? (*chi* vuole renderci così)?
+* perché le ditte hanno scelto proprio i problemi matematici? (perché i matematici sono appunto early adopters e quindi possono capire presto le potenzialità, ma anche perché nella nostra cultura matematica = intelligenza, associazione tossica)
+* già che ci sono mi sono messa a leggere un po' di commenti su internet fatti da non matematici, per vedere come prendessero questa notizia fuori dal nostro mondo. C'è chi ha concluso che questa sia la dimostrazione di un'intelligenza sovrumana dei chatbot; c'è chi ha ritenuto che vedere pubblicate le dimostrazioni equivalesse a dire che le dimostrazioni erano verificate e che quindi l'ipotesi di Riemann fosse stata dimostrata (scrivo al 21/10)
+in generale però ho visto due squadre nettamente divise tra ottimismo e pessimismo. È un grosso peccato, perché mi sembra che tutti abbiano un po' di ragione in realtà, ma soprattutto che le cose interessanti siano nel messo: come trasmettere quindi questo dibattito così ricco fuori dalla comunità matematica? (Forse sono io che devo iniziare a leggere di più Quanta Magazine, o a girare un po' di più gli articoli di Quanta alla gente che conosco.) Questo personalmente mi porta a concludere che è un momento enorme per la divulgazione matematica, ma anche per la divulgazione della *cultura* matematica, intesa come convenzione della comunità matematica, come racconto della vita dei matematici.
+* alla fine una gamma di emozioni: ancora rabbia che non riesco a togliere, perché mi sembra che qualcuno ci stia rubando le parole (ancora un discorso di colonizzazione); però anche speranza, anche desiderio di parlarne, anche curiosità di scoprire cos'altro ci aspetta nella matematica
+non vorrei essere classificata nè come pessimista nè come ottimista: ho simpatia per il pessimismo (che onestamente sento leggermente più vicino a me) e molta curiosità per l'ottimismo, proprio perché mi è più lontano. Anche se in realtà una componente di fondo di ottimismo c'è, nella fiducia che ripongo nel dialogo.
 

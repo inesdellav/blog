@@ -9,6 +9,8 @@ description: "idee in sviluppo"
 essere umani, inteso come essere imperfetti, o essere compassionevoli, ma anche semplicemente essere persone (e non bot)
 ma sta andando molto di moda negli angoli giusti di internet: vedi indieweb
 
+"[...] la fiducia è l'unica vera resistenza al presente, la fiducia è creativa. E per averla bisogna avere idee e dismettere i miti di morte (fine della storia, fine del futuro, fine del mondo) e tentare approssimazioni." (Chiara Valerio, *La matematica è politica*)
+
 # come riposarsi
 di mio vago da tutte le parti come una pallina impazzita e non riesco a riposare
 mi sento in colpa quando riposo
@@ -39,3 +41,8 @@ La matematica è pensieri oziosi alla ricerca del kairos (se non devi cercare di
 
 # non esiste il futuro; esistono i futuri
 Il futuro sta fermo, ma noi ci muoviamo nello spazio infinito - Rilke (il contrario di quello che sto cercando di dire)
+
+# la libertà è vuota senza l'amore
+siamo liberi ma ci sentiamo soli
+l'uomo è condannato a essere libero: pensavamo che la libertà fosse una promessa ma in realtà è (può essere) una fregatura [dillo a tutte le persone che vivono in dittature]
+cosa te ne fai di essere libero? di essere il re delle piante dei tuoi piedi?
