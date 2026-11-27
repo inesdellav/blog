@@ -127,3 +127,15 @@ in generale però ho visto due squadre nettamente divise tra ottimismo e pessimi
 * alla fine una gamma di emozioni: ancora rabbia che non riesco a togliere, perché mi sembra che qualcuno ci stia rubando le parole (ancora un discorso di colonizzazione); però anche speranza, anche desiderio di parlarne, anche curiosità di scoprire cos'altro ci aspetta nella matematica
 non vorrei essere classificata nè come pessimista nè come ottimista: ho simpatia per il pessimismo (che onestamente sento leggermente più vicino a me) e molta curiosità per l'ottimismo, proprio perché mi è più lontano. Anche se in realtà una componente di fondo di ottimismo c'è, nella fiducia che ripongo nel dialogo.
 
+--
+ci spazzerà via tutti perché è intelligentissimo perché dimostra tutto, così dicono
+ma perché viviamo in un mondo dove essere portati per la matematica = essere intelligentissimi
+(che è un'idea che avvicina le ditte alla matematica e allontana le persone)
+
+altro motivo per cui le ditte perseguono così tanto la matematica:
+i matematici sono early adopter di un sacco di tecnologie;
+storicamente siamo sempre stati alla frontiera (pur rimandendo affezionati alla lavagna col gesso)
+
+come fanno a esserci differenze di opinione così ampie su quello che possono fare gli LLM? (mi sembra abbastanza facile da misurare)
+anche perchè quello che fanno ora != quello che potranno fare in futuro (quello sì che è un'opinione)
+i matematici mi sembrano in una buona posizione per avere un'opinione relativamente realistica, proprio perché sono utilizzatori avanzati
