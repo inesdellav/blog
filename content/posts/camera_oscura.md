@@ -40,7 +40,7 @@ un modo diverso di misurare il tempo, non regolare ma concentrato in pochi momen
 La matematica è pensieri oziosi alla ricerca del kairos (se non devi cercare di ottenere fondi...). Quanti matematici, discutendo di ai, si sono messi a raccontare le proprie storie? Storie di persone che avevano incontrato, di coincidenze, di kairos, tempo non come tempo cronologico ma come occasione favorevole?
 
 # non esiste il futuro; esistono i futuri
-Il futuro sta fermo, ma noi ci muoviamo nello spazio infinito - Rilke (il contrario di quello che sto cercando di dire)
+Cory Doctorow lo spiega molto bene
 
 # la libertà è vuota senza l'amore
 siamo liberi ma ci sentiamo soli

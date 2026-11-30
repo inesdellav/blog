@@ -1,6 +1,6 @@
 ---
-title: "Matematica e LLM : idee al vento"
-date: "2026-10-24"
+title: "Matematica e LLM: idee al vento"
+date: "2026-11-29"
 description: "idee al vento"
 ---
 # Rabbia
@@ -129,6 +129,9 @@ anche se OpenAI e Claude != Axiom Math e cose del genere; i secondi mi sembra lo
 trovate pubblicitarie senza ascoltarci
 
 io non capisco perché voi non siate contenti se potete scoprire così tante cose
+Il punto è che siamo anche contenti, ma anche tristi, ma anche arrabbiati, ma anche confusi, ma anche sorpresi. Il punto è che la scoperta è un viaggio, come abbiamo detto. Il punto è che matematica è anche trovare le definizioni oltre che i teoremi.
+
+Ma se un domani gli LLM dovessero trovare anche la teoria al posto nostro? Lì per lì ho risposto: aprirò una pasticceria.
 
 
 le varie ditte AI che dimostrano risultati matematici partono da presupposti filosofici (in un certo senso culturali), assiomi per così dire, molto diversi da quelli dei matematici. Per tanti matematici un risultato ha valore
