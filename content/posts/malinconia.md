@@ -1,9 +1,8 @@
 ---
-title: "Storia della mia malinconia"
+title: "Breve storia della mia malinconia"
 date: "2026-12-22"
 ---
 
-# Storia della mia malinconia
 
 Sono sempre stata una persona molto malinconica. Forse perché da bambina non avevo molti amici, quindi passavo tantissimo tempo a figurarmi avveniri migliori (il passato ero troppo piccola per immaginarmelo), o versioni completamente diverse della mia vita. Da ragazza sognavo di fare mille mestieri, la scrittrice, la scienziata, l'attivista; spesso mi immaginavo anche come una gigantessa che faceva la ruota sulle montagne, oppure di fare l'equilibrista sui tralicci dell'alta tensione, oppure di volare nel cielo scrivendo come nel *Mago dei numeri*.
 
