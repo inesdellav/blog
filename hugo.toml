@@ -1,6 +1,6 @@
 baseURL = 'https://www.colorimancanti.it/'
 title = 'Colori Mancanti'
-theme = 'zen'
+theme = 'anubis2'
 enableRobotsTXT = true
 timeZone = 'Europe/Rome'
 
@@ -42,35 +42,24 @@ defaultContentLanguageInSubdir = false
 
 [params]
   description = 'è solo nel buio che ritrovo colori mancanti'
-  githubRepoUrl = 'https://github.com/inesdellav/blog'
-  defaultPostLayout = 'grid'
+  locale = 'it-IT'
+  dateFormat = '2006-01-02'
   mainSections = ['posts']
-  enableComments = false
-  [params.algolia]
-    appId = ''
-    apiKey = ''
-    indexName = ''
 
-[mediaTypes]
-  [mediaTypes.'application/json']
-    suffixes = ['json']
+  [params.author]
+    name = 'Ines Della Vedova'
 
-[outputs]
-  home = ['HTML', 'RSS', 'FlexSearch']
-  section = ['HTML', 'ArchiveJSON']
-  taxonomy = ['HTML']
-  term = ['HTML']
+  [params.anubis2]
+    colortheme = 'auto'
+    enablecolorthemeswitcher = true
+    enablesummary = true
+    readnextposts = 0
+    socialicons = [
+      { id = 'github', url = 'https://github.com/inesdellav/blog' },
+    ]
 
-[outputFormats.ArchiveJSON]
-  mediaType = 'application/json'
-  baseName = 'archive-month'
-
-# The theme's search.js looks for the index at "/<lang>/flexsearch.json" unless
-# the site language is Chinese, so publish an extra copy there.
-[outputFormats.FlexSearch]
-  mediaType = 'application/json'
-  baseName = 'flexsearch'
-  path = 'it'
+[markup.highlight]
+  style = 'catppuccin-frappe'
 
 [minify]
   disableCSS = false

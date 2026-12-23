@@ -1,0 +1,26 @@
+{{- /* Markdown images. Page-bundle images get their real URL plus intrinsic
+       width/height (prevents layout shift) and lazy loading; anything else
+       (external URLs, static/ files) is rendered exactly as written. */ -}}
+{{- /* urls.Parse fails on URLs browsers accept (e.g. a bare "%"); such
+       destinations are simply rendered as written. */ -}}
+{{- $u := dict "Path" "" -}}
+{{- $parsed := try (urls.Parse .Destination) -}}
+{{- if not $parsed.Err }}{{ $u = $parsed.Value }}{{ end -}}
+{{- $src := .Destination -}}
+{{- $img := false -}}
+{{- if and $u.Path (not $u.Scheme) (not $u.Host) (not (hasPrefix $u.Path "/")) -}}
+  {{- with .PageInner.Resources.Get (strings.TrimPrefix "./" $u.Path) -}}
+    {{- $img = . -}}
+    {{- $src = .RelPermalink -}}
+    {{- with $u.RawQuery }}{{ $src = printf "%s?%s" $src . }}{{ end -}}
+    {{- with $u.Fragment }}{{ $src = printf "%s#%s" $src . }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+<img src="{{ $src | safeURL }}" alt="{{ .PlainText }}"
+  {{- with .Title }} title="{{ . }}"{{ end }}
+  {{- if $img }}
+    {{- if in (slice "jpeg" "png" "gif" "webp" "bmp" "tiff") $img.MediaType.SubType }} width="{{ $img.Width }}" height="{{ $img.Height }}"{{ end }} loading="lazy" decoding="async"
+  {{- end }}
+  {{- with .Attributes.id }} id="{{ . }}"{{ end }}
+  {{- with .Attributes.class }} class="{{ . }}"{{ end }}>
+{{- /* Trim EOF */ -}}

@@ -1,0 +1,20 @@
+{{ define "main" }}
+    {{- /* i18n keys exist only for the built-in taxonomies; custom ones
+           (e.g. "series") fall back to the taxonomy page title / name. */}}
+    <h1>{{ i18n .Data.Singular | default .Title | default (.Data.Plural | humanize) | humanize | markdownify }}</h1>
+    {{ $pages := where .Pages "Params.private" "!=" true }}
+    <div class="list-meta">
+        <p>{{ len $pages }} {{ i18n (.Data.Plural | humanize) | default .Title | default (.Data.Plural | humanize) | markdownify }}</p>
+    </div>
+    
+    <ul class="term-list">
+    {{ range .Data.Terms }}
+        {{ $nonPrivatePages := where .Pages "Params.private" "!=" true }}
+        {{ $postsNum := len $nonPrivatePages }}
+        {{ if gt $postsNum 0 }}
+            <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title | markdownify }}</a> <span class="term-list__count">({{ $postsNum }})</span></li>
+        {{ end}}
+    {{ end }}
+    </ul>
+
+{{ end }}

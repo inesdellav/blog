@@ -1,0 +1,50 @@
+{{ define "main" }}
+    {{ if .Params.private }}
+        <div class="private-page">
+            <h1>{{ i18n "privatePageTitle" }}</h1>
+            <p>{{ i18n "privatePageDesc" }}</p>
+        </div>
+    {{ else }}
+        <article class="post h-entry">
+            <div class="post-header">
+                <div class="post-title-row{{ if .Params.humanDeclared }} has-decl{{ end }}">
+                <header>
+                    {{- /* bundle icon.svg shown via --post-icon, see assets/css/post-icon.css */}}
+                    {{- $icon := .Resources.GetMatch "icon.svg" }}
+                    <h1 class="p-name post-title{{ if .Params.favorite }} favorite{{end}}{{ if .Draft }} draft{{end}}{{ with $icon }} has-post-icon{{ end }}"{{ with $icon }} style="--post-icon: url({{ .RelPermalink }})"{{ end }}>{{ trim .Title  " " | markdownify }}</h1>
+                    {{ partial "post-language-switcher.html" . }}
+                </header>
+                {{ if .Params.humanDeclared }}
+                    {{ partial "human-declaration.html" . }}
+                {{ end }}
+                </div>
+                {{ partial "post-info.html" . }}
+            </div>
+            {{ partial "toc.html" .}}
+            <div class="content e-content">
+                {{ .Content }}
+            </div>
+        </article>
+
+        {{- /* Site hook: layouts/_partials/extend/post-after.html, after the
+               post body and before "Read next" and comments. */}}
+        {{ partial "extend.html" (dict "name" "post-after" "page" .) }}
+
+        {{ $params := partial "params-helper.html" . }}
+        {{ $readNextPosts := $params.readNextPosts }}
+        {{ if gt $readNextPosts 0 }}
+            {{ $related := (where (site.RegularPages.Related .) "Params.private" "ne" true) | first $readNextPosts }}
+            {{ with $related }}
+                <h3 class="read-next-title">{{ i18n "readNext" }}</h3>
+                <ul class="read-next-posts">
+                    {{ range . }}
+                    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+                    {{ end }}
+                </ul>
+            {{ end }}
+        {{ end }}
+
+        {{ partial "feat-comments/comments.html" . }}
+        {{/* MathJax / Mermaid are loaded once per page by features/page-scripts.html (baseof.html). */}}
+    {{ end }}
+{{ end }}

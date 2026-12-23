@@ -1,0 +1,31 @@
+{{ define "main" }}
+    {{- $taxonomy := .Parent }}
+    {{- $taxName := i18n .Data.Singular | default (.Data.Singular | humanize) }}
+    <h1>{{ $taxName | humanize | markdownify }}: {{ .Title | markdownify }}</h1>
+    <div class="list-meta">
+        {{- $toAll := i18n (printf "toAll%s" (.Data.Plural | humanize)) }}
+        {{- with $taxonomy }}
+        <a href="{{ .RelPermalink }}">{{ $toAll | default .Title | humanize }}</a>
+        {{- end }}
+    </div>
+
+     <div class="articles h-feed">
+        {{ $pages := where .Pages "Params.private" "!=" true}}
+
+        {{ $pagesRange := $pages}}
+       
+        {{ range $pagesRange }}
+            <div class="post-short-list h-entry">
+                <div class="post-header">
+                    <header>
+                        <h2 class="p-name post-title{{ if .Params.favorite }} favorite{{end}}{{ if .Draft }} draft{{end}}"><a class="u-url" href="{{ .RelPermalink }}">{{ trim .Title " " | markdownify }}</a></h2>
+                        {{ partial "post-language-switcher.html" . }}
+                    </header>
+                </div>
+                
+                {{ partial "post-info.html" . }}
+            </div>
+        {{ end }}
+    </div>
+
+{{ end }}

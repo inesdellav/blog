@@ -1,0 +1,22 @@
+<div class="header-top">
+    <div class="header-top-left">
+        {{ partial "head/site-title.html" . }}
+        {{ partial "head/theme-switcher.html" . }}
+        {{ partial "head/social-icons.html" . }}
+    </div>
+    <div class="header-top-right">
+
+    </div>
+</div>
+
+{{ if site.Menus.main }}
+    <nav class="noselect">
+        {{ $currentPage := . }}
+        {{ range site.Menus.main }}
+        {{ partial "menu-item.html" (dict "page" $currentPage "menu" "main" "entry" .) }}
+        {{ end }}
+    </nav>
+{{ else }}
+    <nav></nav>
+{{ end }}
+

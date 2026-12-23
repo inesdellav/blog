@@ -1,0 +1,48 @@
+{{- /* HTML5 video. src and type are required.
+       caption (Markdown) and title wrap it in a <figure> with a <figcaption>
+       (title as a heading above the caption); alt sets the accessible label
+       (default: caption, then title); width is pixels ("480") or any CSS width
+       ("60%", "20rem"); class goes on the <figure>, or on the <video> when there
+       is no caption or title; preload defaults to "metadata". */ -}}
+{{- $title := .Get "title" -}}
+{{- $caption := .Get "caption" -}}
+{{- $class := .Get "class" -}}
+{{- $width := string (.Get "width" | default "") -}}
+{{- $label := "" -}}
+{{- with .Get "alt" }}{{ $label = . }}{{ else }}{{ with $caption }}{{ $label = . | markdownify | plainify }}{{ else }}{{ with $title }}{{ $label = . }}{{ end }}{{ end }}{{ end -}}
+{{- $hasFigure := or $title $caption -}}
+{{- if $hasFigure }}
+<figure class="video-figure{{ with $class }} {{ . }}{{ end }}">
+{{- end }}
+<video
+    class="video-shortcode{{ if not $hasFigure }}{{ with $class }} {{ . }}{{ end }}{{ end }}"
+    preload="{{ .Get "preload" | default "metadata" }}"
+    controls
+    {{- with $width }}
+    {{- if findRE `^\d+$` . }}
+    width="{{ . }}"
+    {{- else }}
+    style="width: {{ . | safeCSS }}"
+    {{- end }}
+    {{- end }}
+    {{- with $label }}
+    aria-label="{{ . }}"
+    {{- end }}
+>
+    <source
+        src="{{ .Get "src" }}"
+        type="{{ .Get "type" }}"
+    >
+    {{ i18n "videoIsNotSupported" }}
+</video>
+{{- if $hasFigure }}
+    <figcaption>
+        {{- with $title }}
+        <h4>{{ . }}</h4>
+        {{- end }}
+        {{- with $caption }}
+        {{ . | markdownify }}
+        {{- end }}
+    </figcaption>
+</figure>
+{{- end }}

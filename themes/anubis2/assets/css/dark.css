@@ -1,0 +1,101 @@
+@media (prefers-color-scheme: dark) {
+    html {
+        --title-color: #f0f0f0;
+        --font-color: #dadadb;
+        --bg-color: #1d1e20;
+
+        --card-color: #2e2e33;
+        --card-border-color: #333333;
+
+        --link-color: #599ada;
+        --link-state-color: #ff5858;
+        --link-state-border-color: rgba(238, 54, 54, 0.5);
+
+        --thead-bg-color: #2a2d31;
+        --table-border-color: #4b4f56;
+
+        --nav-bg-color: #2e2e33;
+        --nav-link-color: #b6b6b6;
+
+        --pre-color: #f8f8f2;
+        --pre-bg-color: #292b2d;
+        --pre-border-color: rgba(175, 184, 193, 0.3);
+        --kbd-bg-color: #404347;
+
+        --bq-color: #55595f;
+        --hr-color: #333;
+
+        --pagination-bg-color: #2e2e33;
+        --pagination-link-color: #b6b6b6;
+        --pagination-border-color: #333333;
+        --pagination-border-radius: 5px;
+
+        --post-info-color: #9a9a9a;
+
+        --svg-color: #ccc;
+        --svg-state-color: #ff5858;
+        /* shortcode hint boxes (text contrast >= 4.5 on --bg-color) */
+        --hint-note-color: #4493f8;
+        --hint-tip-color: #3fb950;
+        --hint-warning-color: #d29922;
+        --hint-caution-color: #f85149;
+        --hint-important-color: #ab7df8;
+
+        --badge-border-color: #5a5e66;
+
+        /* backdrop behind transparent SVG illustrations */
+        --img-plate-bg: #ffffff;
+        --post-icon-plate: #e8eaed;
+        --img-plate-padding: 0.75rem;
+    }
+}
+/* Same as above.  */
+html[data-theme='dark'] {
+    --title-color: #f0f0f0;
+    --font-color: #dadadb;
+    --bg-color: #1d1e20;
+
+    --card-color: #2e2e33;
+    --card-border-color: #333333;
+
+    --link-color: #599ada;
+    --link-state-color: #ff5858;
+    --link-state-border-color: rgba(238, 54, 54, 0.5);
+
+    --thead-bg-color: #2a2d31;
+    --table-border-color: #4b4f56;
+
+    --nav-bg-color: #2e2e33;
+    --nav-link-color: #b6b6b6;
+
+    --pre-color: #f8f8f2;
+    --pre-bg-color: #292b2d;
+    --pre-border-color: rgba(175, 184, 193, 0.3);
+    --kbd-bg-color: #404347;
+
+    --bq-color: #55595f;
+    --hr-color: #333;
+
+    --pagination-bg-color: #2e2e33;
+    --pagination-link-color: #b6b6b6;
+    --pagination-border-color: #333333;
+    --pagination-border-radius: 5px;
+
+    --post-info-color: #9a9a9a;
+
+    --svg-color: #ccc;
+    --svg-state-color: #ff5858;
+    /* shortcode hint boxes (text contrast >= 4.5 on --bg-color) */
+    --hint-note-color: #4493f8;
+    --hint-tip-color: #3fb950;
+    --hint-warning-color: #d29922;
+    --hint-caution-color: #f85149;
+    --hint-important-color: #ab7df8;
+
+    --badge-border-color: #5a5e66;
+
+    /* backdrop behind transparent SVG illustrations */
+    --img-plate-bg: #ffffff;
+    --post-icon-plate: #e8eaed;
+    --img-plate-padding: 0.75rem;
+}

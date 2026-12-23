@@ -1,19 +1,22 @@
 # Colori Mancanti
 
-Blog personale di Ines Dellavalle. Sito statico in [Hugo](https://gohugo.io/), tema [Zen](https://themes.gohugo.io/themes/zen/) (`themes/zen`, incluso nel repo), pubblicato su GitHub Pages.
+Blog personale di Ines Della Vedova. Sito statico in [Hugo](https://gohugo.io/), tema
+[Anubis2](https://github.com/hugo-theme-anubis2/hugo-theme-anubis2) (`themes/anubis2`, incluso nel
+repo), pubblicato su GitHub Pages.
 
 - Sito: <https://www.colorimancanti.it/>
 - Lingua: italiano (`defaultContentLanguage = 'it'`), contenuto non in sottocartella → gli URL stanno in radice.
 
 ## Requisiti
 
-Hugo **extended** ≥ 0.166.0 (il tema compila `assets/css/style.scss` con `toCSS`, che richiede la versione extended).
+Hugo **extended** ≥ 0.168.0. (L'extended serve solo se aggiungi CSS in SCSS: il tema compila i suoi
+`.css` direttamente. Il tema dichiara `min_version = 0.158.0`.)
 
 ```bash
 # macOS
 brew install hugo
 # Debian/Ubuntu
-sudo dpkg -i hugo_extended_0.166.0_linux-amd64.deb
+sudo dpkg -i hugo_extended_0.168.0_linux-amd64.deb
 ```
 
 ## Comandi
@@ -26,34 +29,30 @@ hugo --minify --gc                        # build in public/
 ## Struttura
 
 ```
-hugo.toml                  # configurazione sito (lingua, menu, output, ricerca)
+hugo.toml                  # configurazione sito (lingua, menu, params.anubis2)
 content/
   about.md                 # pagina "Chi sono?"
   posts/                   # sezione blog (elencata in home e in /posts/)
-  archive/_index.md        # pagina /archive/
-i18n/it.toml               # stringhe di interfaccia in italiano
-layouts/_partials/         # override del tema: head/css, head/js, footer, sidebar
-static/                    # favicon e icone (copiati in radice dell'output)
-themes/zen/                # tema Zen (incluso nel repo, non submodule)
+  archive/_index.md        # pagina /archive/ (template in layouts/archive/section.html)
+i18n/it.yaml               # stringhe di interfaccia in italiano (il tema ha en/zh/…, non it)
+layouts/
+  archive/section.html     # archivio per mese (il tema non ne ha uno)
+  _partials/head/favicons.html  # favicon.svg + apple-touch-icon
+static/                    # favicon, apple-touch-icon, icone PWA, CNAME
+themes/anubis2/            # tema Anubis2 vendored (non è un submodule)
 .github/workflows/deploy.yml
 ```
 
 ## Note sul tema
 
-Il tema Zen è pensato per siti bilingue (en/zh). Questo sito è monolingua, quindi ci sono
-alcuni override in `layouts/_partials/`:
-
-- `head/css.html` — aggiunge i link a favicon/apple-touch-icon.
-- `head/js.html` — esclude `busuanzi.js` (contatore visite di terze parti, `busuanzi.ibruce.info`).
-- `sidebar.html` — nasconde le card Categorie/Tag quando non ci sono tassonomie e rimuove i contatori di visite.
-- `footer.html` — nasconde la sezione "Link utili" quando `friendshipLinks` è vuoto.
-- `header.html` — rimuove il selettore di lingua (sito monolingua).
-- `../baseof.html` — aggiunge `<link rel="canonical">` e usa `.Site.Language.Direction`.
-- `../robots.txt` — aggiunge la riga `Sitemap:`.
-
-`hugo.toml` pubblica una copia extra dell'indice di ricerca in `/it/flexsearch.json`, perché
-`assets/js/search.js` del tema cerca il file in `/<lingua>/flexsearch.json` per tutte le lingue
-che non siano il cinese.
+- Il tema è **vendored**: sono file normali del repo, non un submodule. Aggiornarlo significa
+  riscaricarlo e sostituire la cartella; per non perdere nulla, tieni le personalizzazioni in
+  `layouts/`, `assets/`, `i18n/`, `static/` di sito (hanno precedenza sul tema).
+- Configurazione del tema sotto `[params.anubis2]` in `hugo.toml`, con chiavi **minuscole**
+  (es. `enablecolorthemeswitcher`, `colortheme = 'auto'`). Elenco completo: `themes/anubis2/PARAMS.md`.
+- CSS/JS personalizzati: metti i file in `assets/css/` e `assets/js/` e dichiarali in
+  `[params.anubis2] customcss` / `customjs` (non serve toccare il tema).
+- Non c'è ricerca interna: il tema non la prevede (Zen usava FlexSearch + Algolia, rimossi).
 
 ## Deploy
 

@@ -1,0 +1,135 @@
+powered:
+  other: "提供"
+
+theme:
+  other: "主題"
+
+readMore:
+  other: "繼續閱讀"
+
+toNewPosts:
+  other: "新文章"
+
+toOldPosts:
+  other: "舊文章"
+
+tag:
+  other: "標籤"
+
+Tags:
+  other: "標籤"
+
+Posts:
+  other: "文章"
+
+category:
+  other: "類別"
+
+Categories:
+  other: "類別"
+
+toAllTags:
+  other: "所有標籤"
+
+toAllCategories:
+  other: "所有類別"
+
+skipToContent:
+  other: "跳至內容"
+
+readNext:
+  other: "閱讀下一篇"
+
+# --- head ---
+pageNumber:
+  other: "第 {{ .PageNumber }} 頁"
+
+rssDescription:
+  other: "{{ .Title }} 的最新文章"
+# --- templates ---
+lastMod:
+  other: "最後修改於"
+
+videoIsNotSupported:
+  other: "你的瀏覽器不支援播放影片"
+
+toggleTheme:
+  other: "切換主題"
+
+humanDeclTitle:
+  other: "人工撰寫聲明"
+
+humanDeclDesc:
+  other: "作者聲明：本文由人工撰寫，核心數據與論述均非 AI 生成（僅使用 AI 潤飾文字）。"
+
+author:
+  other: "作者"
+
+Authors:
+  other: "作者"
+
+toAllAuthors:
+  other: "所有作者"
+
+tableOfContents:
+  other: "目錄"
+
+notFoundTitle:
+  other: "找不到頁面"
+
+notFoundDesc:
+  other: "抱歉，你要找的頁面不存在或已被移動。"
+
+notFoundGoHome:
+  other: "返回首頁"
+
+notFoundBrowse:
+  other: "瀏覽{{ .Section }}"
+
+privatePageTitle:
+  other: "私密頁面"
+
+privatePageDesc:
+  other: "此頁面為私密內容。"
+
+keyTakeaway:
+  other: "重點"
+
+ideaTags:
+  other: "標籤"
+
+ideaStillRaw:
+  other: "尚未成形"
+
+showFullResponse:
+  other: "展開完整回答"
+
+viewStatistics:
+  other: "查看網站統計"
+
+postCount:
+  other: "共 {{ .Count }} 篇文章"
+
+noPosts:
+  other: "尚無文章"
+
+pagination:
+  other: "分頁"
+
+pageXOfY:
+  other: "第 {{ .Current }} / {{ .Total }} 頁"
+# --- interaction ---
+copyCode:
+  other: "複製程式碼"
+
+copied:
+  other: "已複製到剪貼簿"
+
+copyFailed:
+  other: "複製失敗"
+
+switchToDarkTheme:
+  other: "切換至深色主題"
+
+switchToLightTheme:
+  other: "切換至淺色主題"

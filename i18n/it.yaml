@@ -1,0 +1,142 @@
+powered:
+  other: "Generato con"
+
+theme:
+  other: "tema"
+
+readMore:
+  other: "Continua a leggere"
+
+toNewPosts:
+  other: "Articoli più recenti"
+
+toOldPosts:
+  other: "Articoli più vecchi"
+
+tag:
+  other: "tag"
+
+author:
+  other: "autore"
+
+Tags:
+  other: "Tag"
+
+Posts:
+  other: "Articoli"
+
+category:
+  other: "categoria"
+
+Categories:
+  other: "Categorie"
+
+toAllTags:
+  other: "Tutti i tag"
+
+toAllAuthors:
+  other: "Tutti gli autori"
+
+toAllCategories:
+  other: "Tutte le categorie"
+
+skipToContent:
+  other: "Vai al contenuto principale"
+
+readNext:
+  other: "Leggi anche"
+
+lastMod:
+  other: "Ultima modifica:"
+
+toNewPost:
+  other: "Articolo più recente"
+
+toOldPost:
+  other: "Articolo più vecchio"
+
+videoIsNotSupported:
+  other: "Il tuo browser non supporta il video"
+
+toggleTheme:
+  other: "Cambia tema chiaro/scuro"
+
+humanDeclTitle:
+  other: "Dichiarazione di scrittura umana"
+
+humanDeclDesc:
+  other: "L'autrice dichiara che questo articolo è scritto da una persona; i suoi contenuti e le sue affermazioni non sono generati dall'IA (l'IA è stata usata solo per rifinire la forma)."
+
+# --- head ---
+pageNumber:
+  other: "Pagina {{ .PageNumber }}"
+
+rssDescription:
+  other: "Articoli recenti su {{ .Title }}"
+# --- templates ---
+Authors:
+  other: "Autori"
+
+tableOfContents:
+  other: "Indice"
+
+notFoundTitle:
+  other: "Pagina non trovata"
+
+notFoundDesc:
+  other: "Spiacente, la pagina che cerchi non esiste o è stata spostata."
+
+notFoundGoHome:
+  other: "Torna alla home"
+
+notFoundBrowse:
+  other: "Vai a {{ .Section }}"
+
+privatePageTitle:
+  other: "Pagina privata"
+
+privatePageDesc:
+  other: "Questa pagina è privata."
+
+keyTakeaway:
+  other: "in sintesi"
+
+ideaTags:
+  other: "tag"
+
+ideaStillRaw:
+  other: "ancora grezza"
+
+showFullResponse:
+  other: "mostra la risposta completa"
+
+viewStatistics:
+  other: "Vedi le statistiche del sito"
+
+postCount:
+  one: "{{ .Count }} articolo"
+  other: "{{ .Count }} articoli"
+
+noPosts:
+  other: "Ancora nessun articolo"
+
+pagination:
+  other: "Paginazione"
+
+pageXOfY:
+  other: "Pagina {{ .Current }} di {{ .Total }}"
+# --- interaction ---
+copyCode:
+  other: "Copia il codice"
+
+copied:
+  other: "Copiato negli appunti"
+
+copyFailed:
+  other: "Copia non riuscita"
+
+switchToDarkTheme:
+  other: "Passa al tema scuro"
+
+switchToLightTheme:
+  other: "Passa al tema chiaro"

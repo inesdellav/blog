@@ -1,0 +1,55 @@
+{{ $dateFormat := "2006-01-02" }}
+{{ if site.Params.dateFormat }}
+    {{ $dateFormat = site.Params.dateFormat }}
+{{ end }}
+{{ $machineDateFormat := "2006-01-02" }}
+
+<div class="post-info">
+    {{ if not .Date.IsZero }}
+        <div class="post-date dt-published">
+            <time datetime="{{ .Date.Format $machineDateFormat }}">
+                {{- .Date.Format $dateFormat -}}
+            </time>
+            {{ if ne .Date .Lastmod -}}
+                [{{ i18n "lastMod" }} <time datetime="{{ .Lastmod.Format $machineDateFormat }}">
+                    {{- .Lastmod.Format $dateFormat -}}
+                </time>]
+            {{- end }}
+        </div>
+    {{ end }}
+
+    <a class="post-hidden-url u-url" href="{{ .RelPermalink }}">{{ .RelPermalink }}</a>
+    {{- /* author may be a string, a list of strings, or a map like {name, email};
+           only the name is ever printed (never the email). */ -}}
+    {{- $author := .Params.author | default site.Params.author -}}
+    {{- $authorName := partial "head/author-name.html" $author }}
+    {{ with $authorName }}
+    <a href="{{ site.BaseURL }}" class="p-name p-author post-hidden-author h-card" rel="me">{{ . }}</a>
+    {{ end }}
+
+
+    <div class="post-taxonomies">
+        {{- /* Each value is shown as written in front matter and links to the real
+               term page of the current language (language prefix, baseURL
+               sub-path, URL-encoding). Scalars (tags: foo) are accepted; a value
+               without a term page (e.g. no "authors" taxonomy) is shown unlinked. */}}
+        {{ $page := . }}
+        {{ range slice (dict "tax" "categories" "class" "post-categories" "prefix" "")
+                       (dict "tax" "tags" "class" "post-tags" "prefix" "#")
+                       (dict "tax" "authors" "class" "post-authors" "prefix" "@") }}
+            {{ $cfg := . }}
+            {{ with index $page.Params $cfg.tax }}
+            <ul class="{{ $cfg.class }}">
+                {{ range (cond (reflect.IsSlice .) . (slice .)) }}
+                    {{ $term := site.GetPage (printf "/%s/%s" $cfg.tax (string .)) }}
+                    {{ if and $term (eq $term.Kind "term") }}
+                    <li><a href="{{ $term.RelPermalink }}">{{ $cfg.prefix }}{{ . }}</a></li>
+                    {{ else }}
+                    <li>{{ $cfg.prefix }}{{ . }}</li>
+                    {{ end }}
+                {{ end }}
+            </ul>
+            {{ end }}
+        {{ end }}
+    </div>
+</div>

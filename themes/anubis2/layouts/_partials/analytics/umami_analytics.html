@@ -1,0 +1,8 @@
+{{ $params := partial "params-helper.html" . }}
+{{ $umamiId := $params.services.umami.id }}
+{{ $umamiUrl:= $params.services.umami.url }}
+{{/* services.umami.datacache is still accepted (no config error) but no longer
+     emitted: Umami v2 removed the data-cache attribute. */}}
+{{ $dnt := $params.services.umami.dnt | default "false" }}
+
+<script async defer data-website-id="{{ $umamiId }}" data-do-not-track="{{ $dnt }}" src="{{ $umamiUrl }}"></script>

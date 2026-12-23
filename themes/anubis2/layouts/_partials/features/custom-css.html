@@ -1,0 +1,48 @@
+
+{{ $params := partial "params-helper.html" . }}
+
+{{/* Transpiler for .scss/.sass files: params.anubis2.cssTranspiler, "dartsass" by
+     default (needs the dart-sass binary at build time). LibSass was removed in
+     Hugo v0.170. Plain .css files never need a transpiler. */}}
+{{ $opts := dict "transpiler" $params.cssTranspiler "targetPath" "css/style.css" }}
+
+{{ range $params.customCSS }}
+    <!-- Support remote custom css -->
+    {{ if or (hasPrefix . "http") (hasPrefix . "https") }}
+      <link rel="stylesheet" href="{{ . }}" crossorigin="anonymous">
+      {{ continue }}
+    {{ end }}
+
+    <!-- Load local custom css -->
+    {{ $r := "" }}
+    {{ with resources.Get .  }}
+      {{ $r = . }}
+    {{ else }}
+      {{ errorf "Anubis2: You defined customCSS, but './assets/%s' was not found, please check your config." . }}
+    {{ end }}
+
+    {{ if $r }}
+    {{/* only Sass/SCSS needs transpiling; plain .css passes straight through */}}
+    {{ if or (hasSuffix . ".scss") (hasSuffix . ".sass") }}
+      {{ $file := . }}
+      {{ if and (eq $params.cssTranspiler "libsass") (ge hugo.Version "0.170.0") }}
+        {{ errorf "Anubis2: customCSS '%s' needs a Sass transpiler, but params.anubis2.cssTranspiler is 'libsass', which was removed in Hugo v0.170 (you are running v%s). Set cssTranspiler = \"dartsass\" and install dart-sass (https://gohugo.io/functions/css/sass/#dart-sass), or convert the file to plain .css." $file hugo.Version }}
+        {{ $r = false }}
+      {{ else }}
+        {{/* transformations are lazy: force them (.Content) inside try so a missing
+             dart-sass binary is reported with a clear message */}}
+        {{ with try (toCSS $opts $r).Content }}
+          {{ with .Err }}
+            {{ errorf "Anubis2: customCSS '%s' could not be transpiled with '%s'. For dartsass, install the dart-sass binary and make sure it is on PATH (https://gohugo.io/functions/css/sass/#dart-sass), or convert the file to plain .css. Underlying error: %s" $file $params.cssTranspiler . }}
+            {{ $r = false }}
+          {{ else }}
+            {{ $r = $r | toCSS $opts }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
+    {{ with $r }}{{ with . | minify | fingerprint }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
+    {{ end }}{{ end }}
+    {{ end }}
+{{ end }}

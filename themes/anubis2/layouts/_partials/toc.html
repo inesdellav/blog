@@ -1,0 +1,33 @@
+{{ $params := partial "params-helper.html" . }}
+
+{{ $toc := and (gt $params.tocWordCount 0) (ge .WordCount $params.tocWordCount) }}
+{{ if isset page.Params "toc" }}
+  {{ $toc = page.Params.toc }}
+{{ end }}
+
+{{ if  $toc }}
+  {{ $tocContent := .TableOfContents }}
+  {{ if findRE "<li>" $tocContent }}
+  <!-- we show the toc only if we have element in .TableOfContents -->
+  <details class="toc">
+    <summary>{{ i18n "tableOfContents" }}</summary>
+    <div class="inner">{{ .TableOfContents }}</div>
+  </details>
+  {{ end }}
+{{ end }}
+
+
+<script>
+  (function () {
+    // Let the native <details>/<summary> handle toggling (mouse and keyboard);
+    // clicks inside the expanded list no longer collapse it. Only keep the
+    // "expanded" class (used for the cursor style) in sync.
+    var toc = document.querySelector("details.toc");
+    if (!toc) return;
+    function sync() {
+      toc.classList.toggle("expanded", toc.open);
+    }
+    toc.addEventListener("toggle", sync);
+    sync();
+  })();
+</script>

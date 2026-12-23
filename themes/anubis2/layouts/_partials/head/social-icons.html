@@ -1,0 +1,53 @@
+{{ $params := partial "params-helper.html" . }}
+<ul class="social-icons noselect">
+{{ if or (eq $params.enableColorThemeSwitcher true) (eq $params.colorTheme "auto") }}
+    {{ if $params.enableColorThemeSwitcher }}
+        <li>
+            <button id="theme-toggle" type="button" aria-label="{{ i18n "toggleTheme" | default "Toggle color theme" }}" title="{{ i18n "toggleTheme" | default "Toggle color theme" }}" data-label-dark="{{ i18n "switchToDarkTheme" | default "Switch to dark theme" }}" data-label-light="{{ i18n "switchToLightTheme" | default "Switch to light theme" }}">
+            <span class="theme-icon theme-icon-light">{{ partial "features/font-awesome.html" (dict "iconName" "theme-light" "custom" false) }}</span>
+            <span class="theme-icon theme-icon-dark">{{ partial "features/font-awesome.html" (dict "iconName" "theme-dark" "custom" false) }}</span>
+            </button>
+        </li>
+    {{ end }}
+{{ end }}
+
+{{ $socialData := hugo.Data.social.social_icons }}
+{{ range $params.socialIcons }}
+    {{- $item := . }}
+    {{- /* Each entry is either {id, url} or {id, name}; "name" is filled into the
+           URL template from data/social.yaml. href values go through normal
+           html/template attribute escaping (no printf of user input); safeURL
+           only lifts the scheme allow-list so tg:// etc. keep working. */ -}}
+    {{ $href := "" }}
+    {{ $known := isset $socialData .id }}
+    {{ if isset . "url" }}
+        {{ $href = .url }}
+    {{ else if isset . "name" }}
+        {{ $tpl := "" }}
+        {{ if $known }}{{ $tpl = index $socialData .id }}{{ end }}
+        {{ if not $tpl }}
+            {{ errorf "Anubis2: params.anubis2.socialIcons: the icon %q has no URL template in data/social.yaml, so it cannot be configured with 'name'. Use { id = %q, url = \"https://...\" } instead." .id .id }}
+        {{ else }}
+            {{ $href = replace (string $tpl) "%s" (string .name) }}
+        {{ end }}
+    {{ end }}
+    {{ with $href }}
+        <li>
+            <a href="{{ . | safeURL }}" title="{{ humanize $item.id }}" aria-label="{{ humanize $item.id }}" rel="me">
+            {{ partial "features/font-awesome.html" (dict "iconName" $item.id "custom" (not $known)) }}
+            </a>
+        </li>
+    {{ end }}
+{{ end }}
+
+{{ if $params.enableRssIcon }}
+    {{ with site.Home.OutputFormats.Get "rss" -}}
+        <li>
+            <a {{ printf "href=%q" .RelPermalink | safeHTMLAttr }} title="RSS" aria-label="RSS" rel="me">
+            {{ partial "features/font-awesome.html" (dict "iconName" "rss" "custom" false) }}
+            </a>
+        </li>
+    {{ end -}}
+{{ end }}
+
+</ul>

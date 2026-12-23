@@ -1,0 +1,136 @@
+powered:
+  other: "Erstellt mit"
+
+theme:
+  other: "Theme"
+
+readMore:
+  other: "Weiterlesen"
+
+toNewPosts:
+  other: "Zu neueren Beiträgen"
+
+toOldPosts:
+  other: "Zu älteren Beiträgen"
+
+tag:
+  other: "Schlagwort"
+
+Tags:
+  other: "Schlagwörter"
+
+Posts:
+  other: "Beiträge"
+
+category:
+  other: "Kategorie"
+
+Categories:
+  other: "Kategorien"
+
+toAllTags:
+  other: "Zu allen Schlagwörtern"
+
+toAllCategories:
+  other: "Zu allen Kategorien"
+
+skipToContent:
+  other: "Zum Hauptinhalt springen"
+
+readNext:
+  other: "Weiter lesen"
+
+# --- head ---
+pageNumber:
+  other: "Seite {{ .PageNumber }}"
+
+rssDescription:
+  other: "Neueste Beiträge auf {{ .Title }}"
+# --- templates ---
+lastMod:
+  other: "Zuletzt geändert:"
+
+videoIsNotSupported:
+  other: "Ihr Browser unterstützt kein Video"
+
+toggleTheme:
+  other: "Farbschema wechseln"
+
+humanDeclTitle:
+  other: "Erklärung menschlicher Autorschaft"
+
+humanDeclDesc:
+  other: "Der Autor erklärt, dass dieser Artikel von einem Menschen geschrieben wurde; Kerndaten und Aussagen sind nicht KI-generiert (KI wurde nur zur sprachlichen Glättung genutzt)."
+
+author:
+  other: "Autor"
+
+Authors:
+  other: "Autoren"
+
+toAllAuthors:
+  other: "zu allen Autoren"
+
+tableOfContents:
+  other: "Inhaltsverzeichnis"
+
+notFoundTitle:
+  other: "Seite nicht gefunden"
+
+notFoundDesc:
+  other: "Die gesuchte Seite existiert leider nicht oder wurde verschoben."
+
+notFoundGoHome:
+  other: "Zur Startseite"
+
+notFoundBrowse:
+  other: "{{ .Section }} durchsuchen"
+
+privatePageTitle:
+  other: "Private Seite"
+
+privatePageDesc:
+  other: "Diese Seite ist privat."
+
+keyTakeaway:
+  other: "key takeaway"
+
+ideaTags:
+  other: "tags"
+
+ideaStillRaw:
+  other: "still raw"
+
+showFullResponse:
+  other: "vollständige Antwort anzeigen"
+
+viewStatistics:
+  other: "Website-Statistiken ansehen"
+
+postCount:
+  one: "{{ .Count }} Beitrag"
+  other: "{{ .Count }} Beiträge"
+
+noPosts:
+  other: "Noch keine Beiträge"
+
+pagination:
+  other: "Seitennavigation"
+
+pageXOfY:
+  other: "Seite {{ .Current }} von {{ .Total }}"
+# --- interaction ---
+copyCode:
+  other: "Code kopieren"
+
+copied:
+  other: "In die Zwischenablage kopiert"
+
+copyFailed:
+  other: "Kopieren fehlgeschlagen"
+
+switchToDarkTheme:
+  other: "Zum dunklen Design wechseln"
+
+switchToLightTheme:
+  other: "Zum hellen Design wechseln"

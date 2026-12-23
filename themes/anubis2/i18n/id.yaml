@@ -1,0 +1,135 @@
+powered:
+  other: "Dipersembahkan oleh"
+
+theme:
+  other: "tema"
+
+readMore:
+  other: "Selengkapnya.."
+
+toNewPosts:
+  other: "ke postingan baru"
+
+toOldPosts:
+  other: "ke postingan lama"
+
+tag:
+  other: "tag"
+
+Tags:
+  other: "Tags"
+
+Posts:
+  other: "Tulisan"
+
+category:
+  other: "kategori"
+
+Categories:
+  other: "Kategori"
+
+toAllTags:
+  other: "Lihat semua tags"
+
+toAllCategories:
+  other: "Lihat semua kategori"
+
+skipToContent:
+  other: "Lompat ke konten"
+
+readNext:
+  other: "Baca Selanjutnya"
+
+# --- head ---
+pageNumber:
+  other: "Halaman {{ .PageNumber }}"
+
+rssDescription:
+  other: "Tulisan terbaru di {{ .Title }}"
+# --- templates ---
+lastMod:
+  other: "Terakhir diubah:"
+
+videoIsNotSupported:
+  other: "Peramban Anda tidak mendukung video"
+
+toggleTheme:
+  other: "Ganti tema warna"
+
+humanDeclTitle:
+  other: "Pernyataan ditulis manusia"
+
+humanDeclDesc:
+  other: "Penulis menyatakan artikel ini ditulis oleh manusia; data dan pernyataan utamanya tidak dihasilkan AI (AI hanya dipakai untuk merapikan kalimat)."
+
+author:
+  other: "penulis"
+
+Authors:
+  other: "Penulis"
+
+toAllAuthors:
+  other: "ke semua penulis"
+
+tableOfContents:
+  other: "Daftar Isi"
+
+notFoundTitle:
+  other: "Halaman tidak ditemukan"
+
+notFoundDesc:
+  other: "Maaf, halaman yang Anda cari tidak ada atau telah dipindahkan."
+
+notFoundGoHome:
+  other: "Ke beranda"
+
+notFoundBrowse:
+  other: "Jelajahi {{ .Section }}"
+
+privatePageTitle:
+  other: "Halaman pribadi"
+
+privatePageDesc:
+  other: "Halaman ini bersifat pribadi."
+
+keyTakeaway:
+  other: "key takeaway"
+
+ideaTags:
+  other: "tags"
+
+ideaStillRaw:
+  other: "still raw"
+
+showFullResponse:
+  other: "tampilkan respons lengkap"
+
+viewStatistics:
+  other: "Lihat statistik situs"
+
+postCount:
+  other: "{{ .Count }} tulisan"
+
+noPosts:
+  other: "Belum ada tulisan"
+
+pagination:
+  other: "Navigasi halaman"
+
+pageXOfY:
+  other: "Halaman {{ .Current }} dari {{ .Total }}"
+# --- interaction ---
+copyCode:
+  other: "Salin kode"
+
+copied:
+  other: "Disalin ke papan klip"
+
+copyFailed:
+  other: "Gagal menyalin"
+
+switchToDarkTheme:
+  other: "Beralih ke tema gelap"
+
+switchToLightTheme:
+  other: "Beralih ke tema terang"

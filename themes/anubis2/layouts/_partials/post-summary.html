@@ -1,0 +1,47 @@
+{{ if .Params.private }}
+    <div class="private-page">
+        <h1>{{ i18n "privatePageTitle" }}</h1>
+        <p>{{ i18n "privatePageDesc" }}</p>
+    </div>
+{{ else }}
+    <article class="post-list h-feed post-card">
+        <div class="post-header">
+            <header>
+                {{- /* bundle icon.svg shown via --post-icon, see assets/css/post-icon.css */}}
+                {{- $icon := .Resources.GetMatch "icon.svg" }}
+                <h2 class="p-name post-title{{ if .Params.favorite }} favorite{{end}}{{ if .Draft }} draft{{end}}{{ with $icon }} has-post-icon{{ end }}"{{ with $icon }} style="--post-icon: url({{ .RelPermalink }})"{{ end }}>
+                    <a class="u-url" href="{{ .RelPermalink }}">{{ trim .Title " " | markdownify }}</a>
+                </h2>
+            </header>
+            {{ partial "post-language-switcher.html" . }}
+        </div>
+
+        {{ $params := partial "params-helper.html" . }}
+        {{ if $params.enableSummary }}
+            <div class="content post-summary p-summary">
+                {{- /* The summary repeats the start of the article on list pages: drop
+                       footnote references (their targets are not in the summary and
+                       their ids would be duplicated) and heading ids / anchors. */}}
+                {{- $summary := string .Summary }}
+                {{- $summary = replaceRE `(?s)<sup id="fnref[^"]*">.*?</sup>` "" $summary }}
+                {{- $summary = replaceRE `(?s)<div class="footnotes" role="doc-endnotes">.*?</div>` "" $summary }}
+                {{- $summary = replaceRE `(?s)<a class="heading-anchor"[^>]*>.*?</a>\s*` "" $summary }}
+                {{- $summary = replaceRE `<(h[1-6])([^>]*?)\s+id="[^"]*"` "<$1$2" $summary }}
+                {{ $summary | safeHTML }}
+            </div>
+        {{ end }}
+        
+        {{ if and (.Truncated) ($params.enableReadMoreButton) }}
+            <div class="read-more">
+                <a class="u-url" href="{{ .RelPermalink }}" aria-label="{{ i18n "readMore" }}: {{ .Title | markdownify | plainify }}">{{ i18n "readMore" }}</a>
+            </div>
+        {{ end }}
+        
+        {{/* Tell the list page (`page`) what its summaries need; features/page-scripts.html
+             then loads MathJax / Mermaid once for the whole list. */}}
+        {{ if .Store.Get "hasMermaid" }}{{ page.Store.Set "anubis2.listHasMermaid" true }}{{ end }}
+        {{ if .Params.math }}{{ page.Store.Set "anubis2.listHasMath" true }}{{ end }}
+
+            {{ partial "post-info.html" . }}
+    </article>
+{{ end }}

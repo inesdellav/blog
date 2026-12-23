@@ -1,0 +1,22 @@
+{{- /* Remember the next pager for head.html / title.html (canonical URL and
+       page number of page 2+); see head/head.html. */ -}}
+{{- .Store.Set "anubis2.nextPager" .Paginator.Next -}}
+{{ if or ( .Paginator.HasPrev ) ( .Paginator.HasNext ) }}
+    {{ $toNewPostsMessage := i18n "toNewPosts" }}
+    {{ $toOldPostsMessage := i18n "toOldPosts" }}
+    <nav class="pagination noselect" aria-label="{{ i18n "pagination" }}">
+        <div class="left pagination-item {{ if not .Paginator.HasPrev }}disabled{{ end }}">
+            {{ if .Paginator.HasPrev }}
+                <a href="{{ .Paginator.Prev.URL }}" rel="prev">{{ $toNewPostsMessage }}</a>
+            {{ end }}
+        </div>
+        <div class="pagination-status">
+            {{ i18n "pageXOfY" (dict "Current" .Paginator.PageNumber "Total" .Paginator.TotalPages) }}
+        </div>
+        <div class="right pagination-item {{ if not .Paginator.HasNext }}disabled{{ end }}">
+            {{ if .Paginator.HasNext }}
+                <a href="{{ .Paginator.Next.URL }}" rel="next">{{ $toOldPostsMessage }}</a>
+            {{ end }}
+        </div>
+    </nav>
+{{ end }}

@@ -1,0 +1,1044 @@
+/* Basic */
+
+:root {
+    --card-border-radius: 0.5rem;
+    --card-margin: 1.5rem;
+    /* one size for every page-level title: post, archive, taxonomy, ideas */
+    --page-title-size: 1.625rem;
+    --mono-font: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", "Courier New", "Sarasa Mono SC", "Noto Sans Mono CJK SC", monospace;
+}
+
+html {
+    font-family: system-ui, -apple-system, "Noto Sans SC", "Microsoft YaHei", "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    /* 1 */
+    -ms-text-size-adjust: 100%;
+    /* 2 */
+    -webkit-text-size-adjust: 100%;
+    /* 2 */
+    scroll-behavior: smooth;
+    overflow-y: scroll;
+}
+
+body {
+    margin: 0;
+    font-size: 1.125rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    color: var(--font-color);
+    background: var(--bg-color);
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+main,
+menu,
+nav,
+section {
+    display: block;
+}
+
+.container {
+    max-width: 46rem;
+    margin: 0 auto;
+}
+
+main {
+    outline: none;
+}
+
+/* Table of Contents */
+
+.toc {
+    display: block;
+
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding: 0.5rem 1rem;
+    /* top & bottom, left & right */
+
+    border: 1px solid var(--card-border-color);
+    border-radius: var(--card-border-radius);
+    background: var(--card-color);
+
+    font-size: 0.8rem;
+}
+
+.toc summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.toc .inner {
+    margin: 0px;
+    padding: 0px;
+}
+
+.toc ul {
+    padding-left: 1em;
+    margin-top: 0.2em;
+    margin-bottom: 0.2em;
+}
+
+/* Headers */
+h1 {
+    font-size: 1.4em;
+    letter-spacing: -0.01em;
+}
+
+h2 {
+    color: var(--title-color);
+    font-size: 1.25em;
+    margin-top: 2.5em;
+    margin-bottom: 0.75em;
+    letter-spacing: -0.01em;
+}
+
+.post-title,
+.post-summary h2:first-of-type {
+    margin-top: 0;
+}
+
+h3 {
+    color: var(--title-color);
+    font-size: 1.1em;
+    margin-top: 2em;
+    margin-bottom: 0.5em;
+}
+
+/* Links */
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+}
+
+a:hover,
+a:focus,
+a:active {
+    color: var(--link-state-color);
+    border-bottom: 1px solid var(--link-state-border-color);
+}
+
+a:active,
+a:hover {
+    outline: 0;
+}
+
+a:active {
+    opacity: 0.9;
+}
+
+a.skip-main {
+    left: -999px;
+    position: absolute;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    z-index: -999;
+}
+
+a.skip-main:focus,
+a.skip-main:active {
+    left: auto;
+    top: 0px;
+    width: auto;
+    height: auto;
+    overflow: auto;
+    z-index: 999;
+    padding: 4px 6px 4px 6px;
+    text-decoration: underline;
+    border: none;
+}
+
+/* Table */
+thead {
+    background: var(--thead-bg-color);
+}
+
+/* square corners: with border-collapse, a radius only clips the outer cell borders */
+table {
+    max-width: 100%;
+    display: table;
+    border-spacing: 0;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.highlight table {
+    font-size: inherit;
+}
+
+th,
+td {
+    padding: 0.25rem 0.5rem;
+    border: 1px solid var(--table-border-color);
+}
+
+
+
+/* Code */
+mark {
+    border-radius: 4px;
+}
+
+code,
+pre,
+kbd {
+    color: var(--pre-color);
+    background-color: var(--pre-bg-color);
+    font-family: var(--mono-font);
+    /* relative, so code never outgrows the text around it (summaries, tables, hints) */
+    font-size: 0.875em;
+    line-height: 154%;
+    border-radius: 6px;
+    border: 1px solid var(--pre-border-color);
+    overflow: visible;
+}
+
+/* <code> tag */
+code {
+    padding: 0.1rem 0.3rem;
+}
+
+/* inline code that wraps keeps its frame on every line */
+:not(pre) > code {
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+kbd kbd {
+    font-size: 1em;
+}
+
+pre {
+    padding: 0.75em;
+    margin-bottom: 1em;
+}
+
+pre:has(code.language-txt) {
+    padding: 0.3em 0.6em 0.3em 0.6rem;
+    /* top, right, bottom, left */
+}
+
+/* <kbd> inside <p> */
+/* <kbd> inside <pre> */
+/* p kbd,
+pre kbd {
+    background-color: transparent;
+    border: none;
+} */
+p kbd,
+pre kbd,
+p kbd kbd,
+pre kbd kbd {
+    background-color: var(--kbd-bg-color);
+    border: 1px solid var(--pre-border-color);
+    border-width: 1px 2px 2px 1px;
+    padding: 0.1rem 0.3rem;
+    margin-left: 0.2rem;
+    margin-right: 0.2rem;
+}
+
+p code,
+p kbd {
+    padding: 0.1rem 0.3rem;
+    /* top, bottom */
+    /* margin-right: 4px; */
+}
+
+td pre {
+    border: none;
+    padding: 0px;
+    border-radius: 0px;
+}
+
+td:first-child pre {
+    padding-right: 0;
+}
+
+td:last-child pre {
+    padding-left: 0;
+}
+
+td pre code {
+    /* when there is a line number grid */
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 0px;
+    /* padding-top: 4px; */
+    /* padding-bottom: 4px; */
+}
+
+div.highlight {
+    border-radius: 6px;
+    border: 1px solid var(--pre-border-color);
+    margin-top: 1.25em;
+    margin-bottom: 1.25em;
+    overflow: hidden;
+}
+
+div.highlight div {
+    overflow: auto;
+    padding: 0.3rem 0rem 0.3rem 0rem;
+    /* top, right, bottom, left */
+}
+
+div.highlight pre {
+    border: none;
+    display: block;
+    margin: 0px;
+    overflow: auto;
+    /* Have to add this line, otherwise the "pre" and "code" will have different width */
+    /* padding-left: 10px; */
+    /* padding-right: 10px; */
+    /* padding-top: 10px; */
+    /* padding-bottom: 10px; */
+}
+
+div.highlight code {
+    padding-left: 0px;
+    padding-right: 0px;
+    overflow: unset;
+}
+
+/* line-number anchors (markup.highlight.anchorLineNos = true): follow the
+   highlighter's own text colour instead of assuming a dark background */
+div.highlight code a:hover,
+div.highlight code a:focus {
+    color: inherit;
+    border-bottom: 1px solid currentColor;
+}
+
+pre code,
+pre kbd {
+    color: inherit;
+    background-color: inherit;
+    border: none;
+    padding: 0rem;
+    font-size: 1em;
+}
+
+/* Styles */
+
+blockquote {
+    border-left: 3px solid var(--bq-color);
+    padding: 0.25em 1.25em;
+    margin-left: 0.5em;
+    margin-top: 1.25em;
+    margin-bottom: 1.25em;
+}
+
+p {
+    margin-top: 0.75em;
+    margin-bottom: 0.75em;
+}
+
+hr {
+    color: var(--hr-color);
+    background-color: var(--hr-color);
+    border: none;
+    height: 1px;
+}
+
+/* Header */
+
+.common-header {
+    padding-bottom: 1.5rem;
+    /* border-bottom: thin solid var(--hr-color); */
+}
+
+header a {
+    color: var(--title-color);
+}
+
+header h1 {
+    color: var(--title-color);
+    font-size: 1.125rem;
+    margin-top: 1em;
+    margin-bottom: 0;
+    font-weight: normal;
+}
+
+header h2 {
+    font-size: 1rem;
+    margin: 0;
+    font-weight: normal;
+}
+
+.header-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    /* container owns the vertical rhythm; children stay margin-free */
+    padding: 1rem 0;
+}
+
+.header-top-left {
+    display: flex;
+    align-items: center;
+    /* container owns the gap between title and icons */
+    gap: 1rem;
+}
+
+.site-title {
+    display: inline;
+    white-space: nowrap;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* params.anubis2.logo: height is themable with --site-logo-height */
+.site-title.has-logo a {
+    display: block;
+    line-height: 0;
+    color: var(--title-color);
+}
+
+.site-logo,
+.site-logo > svg {
+    display: block;
+    height: var(--site-logo-height, 1.75rem);
+    width: auto;
+}
+
+.site-logo .logo-accent {
+    fill: var(--link-color);
+}
+
+header nav:not(:empty) {
+    background: var(--nav-bg-color);
+    max-width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* container owns the spacing between links */
+    gap: 0.5rem 5%;
+    padding: 0.5rem 0;
+    border: 1px solid var(--card-border-color);
+    border-radius: var(--card-border-radius);
+    font-size: 0.8rem;
+}
+
+header nav a {
+    display: inline-block;
+    margin: 0;
+    color: var(--nav-link-color);
+}
+
+/* current section: emitted by the menu template as .active and aria-current */
+header nav a:is(.active, [aria-current="page"]) {
+    color: var(--title-color);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.35em;
+}
+
+/* Hover marks the word itself, not the link box: on narrow screens the box is
+   a padded 44px flex cell, so a border-bottom would span the cell's edge. */
+header nav a,
+header nav a:is(:hover, :focus, :active) {
+    border-bottom: 0;
+}
+
+header nav a:is(:hover, :focus-visible) {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.35em;
+}
+
+header nav a:is(.active, [aria-current="page"]):is(:hover, :focus-visible) {
+    text-decoration-thickness: 2px;
+}
+
+.footer-menu a:is(.active, [aria-current="page"]) {
+    font-weight: 600;
+}
+
+/* Social icons */
+.social-icons {
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+.social-icons li {
+    display: inline-flex;
+    align-items: center;
+}
+
+/* >=44x44 touch target for icon links and the theme-toggle button */
+.social-icons a,
+.social-icons button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    vertical-align: middle;
+}
+
+/* theme-toggle button reset: render identically to the icon anchors */
+.social-icons button {
+    background: none;
+    border: none;
+    padding: 0;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+}
+
+.social-icons a:hover,
+.social-icons a:focus,
+.social-icons a:active,
+.social-icons button:hover,
+.social-icons button:focus,
+.social-icons button:active {
+    color: inherit;
+    border-bottom: none;
+    text-decoration: none;
+}
+
+.inline-svg {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* size the actual svg (icons ship with hardcoded width/height="24") */
+.inline-svg svg {
+    display: block;
+    width: 1.15rem;
+    height: 1.15rem;
+}
+
+
+/* Pages */
+main h1 {
+    margin-top: 0rem;
+    font-size: var(--page-title-size);
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+/* a Markdown h1 inside the content stays below the page title */
+.e-content h1 {
+    font-size: 1.4em;
+}
+
+.post-card {
+    border: 1px solid var(--card-border-color) !important;
+    border-radius: 0.5rem;
+    padding: 1rem 1rem 1rem 1rem;
+    background: var(--card-color);
+}
+
+article:not(:last-of-type) {
+    margin-bottom: var(--card-margin);
+}
+
+.post-short-list:first-of-type {
+    margin-top: 1rem;
+}
+
+.post-short-list img {
+    max-width: 100%;
+    display: block;
+    height: auto;
+    margin: 0 auto .5rem;
+}
+
+.post-short-list video {
+    max-width: 100%;
+    display: block;
+    height: auto;
+    margin: 0 auto .5rem;
+}
+
+/* Articles */
+
+.post-short-list .post-header {
+    margin-top: 0.0rem;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+}
+
+.post-header {
+    font-size: 0.875rem;
+    line-height: 1.4em;
+}
+
+.post-header header {
+    display: inline;
+}
+
+.post-short-list .post-title {
+    display: inline;
+}
+
+/* inline + leading word joiner (U+2060): the badge never wraps away from the last word */
+.post-title.favorite::after {
+    content: "\2060🌟";
+    margin-left: 0.2rem;
+}
+
+.post-title.draft::after {
+    content: "\2060✏️";
+    margin-left: 0.2rem;
+}
+
+.post-title.favorite.draft::after {
+    content: "\2060🌟\a0✏️";
+    margin-left: 0.2rem;
+}
+
+/* article:not(:last-of-type) {
+    border-bottom: thin solid var(--hr-color);
+    padding-bottom: 2rem;
+} */
+
+/* entry titles on list cards (h2) */
+article header :is(h1, h2) {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin-bottom: 0.5em;
+    font-weight: 600;
+    display: inline;
+}
+
+/* page titles: a single post's <h1> and list/section headings (e.g. the archive)
+   share --page-title-size with taxonomy and ideas titles. */
+article header h1,
+.articles > h1.post-title {
+    font-size: var(--page-title-size);
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+article header :is(h1, h2) a {
+    color: var(--title-color);
+    border: none;
+    text-decoration: none;
+}
+
+.post :is(h1, h2, h3, h4, h5, h6) {
+    position: relative;
+}
+
+.post :is(h1, h2, h3, h4, h5, h6) a,
+.post :is(h1, h2, h3, h4, h5, h6) a:is(:hover, :focus, :active) {
+    border-bottom: none;
+}
+
+.post :is(h1, h2, h3, h4, h5, h6) svg {
+    stroke: var(--svg-color);
+}
+
+.post :is(h1, h2, h3, h4, h5, h6) svg:is(:hover, :focus, :active) {
+    stroke: var(--svg-state-color);
+}
+
+.post-info {
+    color: var(--post-info-color);
+    font-size: 0.75rem;
+    margin-top: 1em;
+    display: flex;
+    gap: 1rem;
+}
+
+.post-info a {
+    color: var(--post-info-color);
+}
+
+.post-info a:hover {
+    color: var(--link-state-color);
+}
+
+.post-list .post-info {
+    display: block;
+}
+
+.post-short-list .post-info {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+}
+
+.post-taxonomies {
+    display: inline;
+}
+
+.post-hidden-url {
+    display: none;
+}
+
+.post-hidden-author {
+    display: none;
+}
+
+.post-date {
+    white-space: nowrap;
+}
+
+.post-categories {
+    display: inline;
+    list-style-type: none;
+    padding: 0;
+}
+
+.post-categories li {
+    display: inline;
+    margin-right: 1rem;
+}
+
+.post-tags {
+    display: inline;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.post-tags li {
+    display: inline;
+    margin-right: 1rem;
+}
+
+.post-authors {
+    display: inline;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.post-authors li {
+    display: inline;
+    margin-right: 1rem;
+}
+
+article img {
+    max-width: 100%;
+    display: block;
+    height: auto;
+    margin: 1.5em auto;
+}
+
+article figcaption {
+    color: var(--post-info-color);
+    text-align: center;
+    font-size: 0.85em;
+    margin-top: -1em;
+    margin-bottom: 1.5em;
+}
+
+article table + figcaption {
+    margin-top: 0.5em;
+}
+
+article video {
+    max-width: 100%;
+    display: block;
+    height: auto;
+    margin: 1.5em auto;
+}
+
+.read-more {
+    margin: 1em 0;
+    font-size: 0.875rem;
+}
+
+.post-summary {
+    margin-top: 0.5rem;
+    display: block;
+    font-size: 0.875rem;
+}
+
+.post-summary>p {
+    display: block;
+}
+
+.post-translations {
+    margin-left: 0.5rem;
+    list-style: none;
+    padding: 0;
+    display: inline;
+    font-size: 0.75rem;
+    color: var(--font-color);
+}
+
+.post-translations>li {
+    display: inline;
+}
+
+.post-translations>li:not(:last-child)::after {
+    content: "|";
+    display: inline-block;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+
+.post-translations>li a {
+    color: var(--link-color);
+}
+
+.post-translations>li a:hover,
+.post-translations>li a:focus {
+    color: var(--link-state-color);
+}
+
+.read-next-title {
+    margin-bottom: 0;
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px dashed var(--thead-bg-color);
+}
+
+.read-next-posts {
+    margin-top: 5px;
+    list-style-type: "- ";
+    padding-inline-start: 20px;
+}
+
+/* Pagination */
+
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3rem;
+    text-align: center;
+    font-size: 0.875rem;
+}
+
+.pagination-item {
+    border: 1px solid var(--pagination-border-color);
+    border-radius: var(--pagination-border-radius);
+    background: var(--pagination-bg-color);
+    padding: 0.25rem 0.75rem;
+}
+
+.pagination-item a {
+    color: var(--pagination-link-color);
+}
+
+.pagination-item a:hover,
+.pagination-item a:focus {
+    color: var(--link-state-color);
+    border-bottom: 0;
+}
+
+.disabled {
+    visibility: hidden;
+}
+
+.post-pagination .pagination-item {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 16rem;
+}
+
+/* Footer */
+
+.common-footer {
+    padding-top: 1.5rem;
+    margin-top: 3rem;
+    font-size: 0.75rem;
+    margin-bottom: 1.5rem;
+    color: var(--pagination-link-color);
+}
+
+.common-footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 0.5rem;
+}
+
+/* Footer utilities */
+.footer-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-licenses {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* 32x32 target around the 16px icon (above the 24px WCAG 2.5.8 minimum)
+   without widening the footer row enough to wrap it on small screens; the
+   negative block margin keeps the row as tall as the text */
+.footer-stat-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 32px;
+    min-height: 32px;
+    margin-block: -8px;
+    border-bottom: none;
+    cursor: pointer;
+    color: var(--pagination-link-color);
+}
+
+.footer-beian-icon {
+    width: 1rem;
+    height: 1rem;
+    object-fit: contain;
+}
+
+ul.language-select,
+ul.footer-menu {
+    padding-left: 0;
+    list-style: none;
+    display: flex;
+}
+
+ul.language-select>li,
+ul.footer-menu>li {
+    margin-right: 1rem;
+}
+
+/* .h-card {
+    display: none;
+} */
+
+/* Copy code  */
+.highlight {
+    position: relative;
+}
+
+.highlight:hover .highlight-copy-btn {
+    opacity: 1;
+    border: 1px solid var(--pre-border-color);
+}
+
+.highlight-copy-btn {
+    /* hidden but still focusable: keep it in the Tab order */
+    opacity: 0;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    border: 1px solid var(--pre-border-color);
+    border-radius: 6px;
+    padding: 1px;
+    font-size: 0.7rem;
+    line-height: 1.8;
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.1);
+    min-width: 22px;
+    text-align: center;
+    transition: border 0.3s;
+    transition: background-color 0.3s;
+}
+
+.highlight-copy-btn:hover {
+    transition-duration: .1s;
+    background-color: rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+}
+
+/* Make copy button visible when focused via keyboard */
+.highlight:focus-within .highlight-copy-btn,
+.highlight .highlight-copy-btn:focus,
+.highlight .highlight-copy-btn:focus-visible {
+    opacity: 1;
+}
+
+.highlight-copy-btn,
+.highlight-copy-btn svg {
+    vertical-align: middle;
+    margin: 8px;
+}
+
+/* Touch devices: show button without hover */
+@media (hover: none) and (pointer: coarse) {
+    .highlight .highlight-copy-btn {
+        opacity: 1;
+    }
+}
+
+/* Reduced motion: remove transitions */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+    .highlight-copy-btn {
+        transition: none;
+    }
+}
+
+/* Others */
+.noselect {
+    -webkit-touch-callout: none;
+    /* iOS Safari */
+    -webkit-user-select: none;
+    /* Safari */
+    -khtml-user-select: none;
+    /* Konqueror HTML */
+    -moz-user-select: none;
+    /* Firefox */
+    -ms-user-select: none;
+    /* Internet Explorer/Edge */
+    user-select: none;
+    /* Non-prefixed version, currently
+                                    supported by Chrome and Opera */
+}
+
+
+/* Media Queries */
+
+@media (max-width: 840px) {
+    .pagination-item {
+        padding: 0.5rem 0.5rem;
+        font-size: 0.8rem;
+    }
+
+    .post-pagination .pagination-item {
+        max-width: 10rem;
+    }
+}
+
+.e-content {
+    font-size: 1rem;
+    line-height: 1.75;
+}
+
+.e-content ul,
+.e-content ol {
+    padding-left: 1.5em;
+    margin-top: 0.75em;
+    margin-bottom: 0.75em;
+}
+
+.e-content li {
+    margin-top: 0.25em;
+    margin-bottom: 0.25em;
+}
+
+.e-content li > ul,
+.e-content li > ol {
+    margin-top: 0.25em;
+    margin-bottom: 0.25em;
+}
