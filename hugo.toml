@@ -57,7 +57,7 @@ defaultContentLanguageInSubdir = false
   mainSections = ['posts']
 
   [params.author]
-    name = 'Ines Della Vedova'
+    name = 'Ines'
 
   [params.anubis2]
     colortheme = 'auto'
