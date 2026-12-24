@@ -39,6 +39,16 @@ defaultContentLanguageInSubdir = false
     pageRef = '/archive/'
     weight = 40
     identifier = 'archive'
+  [[languages.it.menus.main]]
+    name = 'Categorie'
+    pageRef = '/categories/'
+    weight = 50
+    identifier = 'categories'
+  [[languages.it.menus.main]]
+    name = 'Etichette'
+    pageRef = '/tags/'
+    weight = 60
+    identifier = 'tags'
 
 [params]
   description = 'è solo nel buio che ritrovo colori mancanti'
