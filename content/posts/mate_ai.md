@@ -2,6 +2,7 @@
 title: "Matematica e LLM: idee al vento"
 date: "2026-11-29"
 description: "idee al vento"
+categories: "matematica"
 ---
 # Rabbia
 Quando ho saputo che forse OpenAI aveva (forse) risolto le equazioni di Navier Stokes, ho provato un senso di insofferenza viscerale. Il mio primo pensiero è stato: chissenefrega, la matematica non è per le cose, è per le persone. L'idea che qualcosa di matematico fatto da qualcosa che non fosse una persona potesse essere interessante mi sembrava filisteo, qualcosa che avrebbe potuto pensare solo qualcuno che ritenesse che la matematica fosse solo una questione di risultati, non di quello che si trova strada facendo.
