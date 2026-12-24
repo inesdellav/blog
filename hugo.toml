@@ -55,7 +55,6 @@ defaultContentLanguageInSubdir = false
   locale = 'it-IT'
   dateFormat = '2006-01-02'
   mainSections = ['posts']
-  math = true
 
   [params.author]
     name = 'Ines Della Vedova'
