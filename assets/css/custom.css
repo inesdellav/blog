@@ -20,15 +20,15 @@
 
   @media (prefers-color-scheme: light) {
     html {
-      --c-primary: #15bbe5;
-      --c-secondary: #b5dd03;
-      --c-accent: #f580f9;
+      --c-primary: #27d0ff;
+      --c-secondary: #bfff1d;
+      --c-accent: #e78df0;
     }
   }
   html[data-theme="light"] {
-    --c-primary: #15bbe5;
-    --c-secondary: #b5dd03;
-    --c-accent: #f580f9;
+    --c-primary: #27d0ff;
+    --c-secondary: #bfff1d;
+    --c-accent: #e78df0;
   }
 
   /* ---- accent roles ---------------------------------------------------
