@@ -1,5 +1,5 @@
 ---
-draft = true
+draft: true
 title: "Breve storia della mia malinconia"
 date: "2026-12-22"
 ---
