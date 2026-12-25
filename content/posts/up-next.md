@@ -19,9 +19,11 @@ Questo sito cresce insieme a me, e ho un sacco di idee su come crescere!
 - [ ] Mettere il nome del sito sotto forma di immagine
 - [ ] Mettere modalità notte di default
 - [ ] Mettere sottotitolo del blog
-- [ ] Cambiare i colori
 - [ ] Cambiare "Generato con Hugo, tema Anubis2" con "Fatto con il <3 - e con Hugo + Anubis2"
+- [ ] Rendere modalità notte di default
+- [ ] Togliere Camera oscura dall'ordine cronologico dei post (magari togliere anche Up next)
 - [x] Etichettare i post per contenuto
+- [x] Cambiare i colori
 
 # Cambiamenti di contenuto
 - [ ] Mettere pagina "about me"
