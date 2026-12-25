@@ -2,11 +2,12 @@
 title: "la matematica è poetica"
 date: "2026-10-24"
 description: "ci sto lavorando"
+draft: true
 ---
 
 NB il titolo di questo saggio è un omaggio al libro *La matematica è politica* di Chiara Valerio, che cito molte volte in questo saggio
 
-
+> I think that natural truths will cease to be spat at us like insults, that aesthetics will once more be linked with ethics, and that people will become aware that in casting out aesthetics that they also cast out a respect for human life, a respect for creation, a respect for spiritual values. Aesthetics was an expression of man's need to be in love with his world. The cult of ugliness is a regression. It destroys our appetite, our love for our world. (Anais Nin, nota matematica)
 
 la matematica è una materia umanistica: opinione che scandalizza tutti quando la presento
 
