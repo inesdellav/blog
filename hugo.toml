@@ -62,6 +62,7 @@ defaultContentLanguageInSubdir = false
   [params.anubis2]
     colortheme = 'auto'
     enablecolorthemeswitcher = true
+    customcss = ['css/custom.css']
     enablesummary = true
     readnextposts = 0
     socialicons = [

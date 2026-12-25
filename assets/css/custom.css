@@ -1,0 +1,67 @@
+/* Site palette. Loaded after the anubis2 bundle (head/head.html -> features/custom-css.html),
+   so equal-specificity rules here win.
+   Dark mode uses the bright trio as-is; light mode keeps the user's choices even though
+   --link-color (2.3:1) and --nav-link-color (1.6:1) fall below WCAG text contrast on #fff. */
+
+@media screen {
+  /* ---- palette tokens ------------------------------------------------ */
+  @media (prefers-color-scheme: dark) {
+    html {
+      --c-primary: #1ac0ea;
+      --c-secondary: #d4fc22;
+      --c-accent: #f398f6;
+    }
+  }
+  html[data-theme="dark"] {
+    --c-primary: #1ac0ea;
+    --c-secondary: #d4fc22;
+    --c-accent: #f398f6;
+  }
+
+  @media (prefers-color-scheme: light) {
+    html {
+      --c-primary: #15bbe5;
+      --c-secondary: #b5dd03;
+      --c-accent: #f580f9;
+    }
+  }
+  html[data-theme="light"] {
+    --c-primary: #15bbe5;
+    --c-secondary: #b5dd03;
+    --c-accent: #f580f9;
+  }
+
+  /* ---- accent roles ---------------------------------------------------
+     primary -> rest, accent -> hover/active, secondary -> nav + selection.
+     Selectors match the theme's own shapes so the cascade ties break our way. */
+  html,
+  html[data-theme="light"],
+  html[data-theme="dark"] {
+    --link-color: var(--c-primary);
+    --link-state-color: var(--c-accent);
+    --svg-state-color: var(--c-accent);
+    --nav-link-color: var(--c-secondary);
+  }
+
+  html[data-theme="light"] {
+    --link-state-border-color: rgba(245, 128, 249, 0.5);
+  }
+  html[data-theme="dark"] {
+    --link-state-border-color: rgba(243, 152, 246, 0.5);
+  }
+  @media (prefers-color-scheme: light) {
+    html {
+      --link-state-border-color: rgba(245, 128, 249, 0.5);
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    html {
+      --link-state-border-color: rgba(243, 152, 246, 0.5);
+    }
+  }
+
+  ::selection {
+    background: var(--c-secondary);
+    color: #1d1e20;
+  }
+}
