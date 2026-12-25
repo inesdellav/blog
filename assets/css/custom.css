@@ -7,27 +7,27 @@
   /* ---- palette tokens ------------------------------------------------ */
   @media (prefers-color-scheme: dark) {
     html {
-      --c-primary: #1ac0ea;
-      --c-secondary: #d4fc22;
+      --c-primary: #d4fc22;
+      --c-secondary: #1ac0ea;
       --c-accent: #f398f6;
     }
   }
   html[data-theme="dark"] {
-    --c-primary: #1ac0ea;
-    --c-secondary: #d4fc22;
+    --c-primary: #d4fc22;
+    --c-secondary: #1ac0ea;
     --c-accent: #f398f6;
   }
 
   @media (prefers-color-scheme: light) {
     html {
-      --c-primary: #27d0ff;
-      --c-secondary: #75c702;
+      --c-primary: #75c702;
+      --c-secondary: #27d0ff;
       --c-accent: #e78df0;
     }
   }
   html[data-theme="light"] {
-    --c-primary: #27d0ff;
-    --c-secondary: #75c702;
+    --c-primary: #75c702;
+    --c-secondary: #27d0ff;
     --c-accent: #e78df0;
   }
 
