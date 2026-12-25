@@ -2,6 +2,7 @@
 title: "Potare l'albero della vita"
 date: "2026-11-15"
 description: "cosa vuol dire diventare grandi?"
+categories: "personale"
 ---
 > Vidi la mia vita diramarsi davanti a me come il verde albero di fico del racconto.
 > 

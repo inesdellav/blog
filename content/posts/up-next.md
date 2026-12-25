@@ -2,6 +2,7 @@
 title: "Up next"
 date: "2026-09-26"
 description: "Cose che vorrei fare con questo sito, tecniche e di contenuto"
+categories: "meta"
 ---
 
 Questo sito cresce insieme a me, e ho un sacco di idee su come crescere! 

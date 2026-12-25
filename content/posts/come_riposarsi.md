@@ -2,6 +2,7 @@
 title: "Come riposarsi"
 date: "2026-10-11"
 description: "idee in sviluppo"
+categories: "personale"
 ---
 
 # come riposarsi

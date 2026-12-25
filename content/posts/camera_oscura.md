@@ -2,6 +2,7 @@
 title: "Camera oscura"
 date: "2026-09-26"
 description: "idee in sviluppo"
+categories: "meta"
 ---
 *La camera oscura è il posto in cui si sviluppano le fotografie. Questa è la pagina dove iniziano a svilupparsi i miei pensieri. Sono in uno stato molto molto grezzo, divisi grossolanamente per argomento; non appena inizieranno a formarsi degli aggregati di pensieri, li toglierò e li trasformerò in articoli a sè stanti.*
 
