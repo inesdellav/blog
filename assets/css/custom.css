@@ -21,13 +21,13 @@
   @media (prefers-color-scheme: light) {
     html {
       --c-primary: #27d0ff;
-      --c-secondary: #90b82c;
+      --c-secondary: #75c702;
       --c-accent: #e78df0;
     }
   }
   html[data-theme="light"] {
     --c-primary: #27d0ff;
-    --c-secondary: #90b82c;
+    --c-secondary: #75c702;
     --c-accent: #e78df0;
   }
 
