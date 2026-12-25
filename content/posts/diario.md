@@ -11,9 +11,8 @@ Di tanto in tanto mi piace girare per subreddit di diari. Sono tutti diari belli
 
 ## Non farti vincolare dalla scrittura
 Sentiti libero di esprimerti con tutti i mezzi che hai a disposizione! Appiccica scontrini, biglietti, adesivi; fai disegni; inserisci della musica se vuoi. Dall'inizio di quest'anno, in fondo a ogni volume del mio diario ho messo una sezione che si intitola "La playlist di questi giorni", dove metto qualunque canzone con cui vado in fissa, dai pezzi più beceri a quelli più colti. (Tendono abbastana al becero.)
-<details>
-<summary> La mia playlist del 2026, secondo i miei diari </summary>
 
+{{< details summary="La mia playlist del 2026, secondo i miei diari" >}}
 * *Tears*, Sabrina Carpenter
 * *Computer Love*, Kraftwerk
 * *Where Is My Husband!*, Raye
@@ -41,7 +40,8 @@ Sentiti libero di esprimerti con tutti i mezzi che hai a disposizione! Appiccica
 * *Expectations*, Olivia Rodrigo & Chappell Roan
 * *La mia parte intollerante*, Caparezza
 * *Another Love*, Tom Odell
-</details>
+{{< /details >}}
+
 
 ## Non farti vincolare dal formato
 Fino ai sedici anni circa ho scritto solo su diari cartacei (rigorosamente su quadernini regalati o raccattati in giro per casa). Poi ho iniziato a scrivere nelle note del telefono, e di tanto in tanto a stamparle e appiccicarle nel mio diario.
