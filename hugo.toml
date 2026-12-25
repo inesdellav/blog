@@ -35,20 +35,20 @@ defaultContentLanguageInSubdir = false
     weight = 30
     identifier = 'posts'
   [[languages.it.menus.main]]
-    name = 'Archivio'
-    pageRef = '/archive/'
-    weight = 40
-    identifier = 'archive'
-  [[languages.it.menus.main]]
     name = 'Categorie'
     pageRef = '/categories/'
-    weight = 50
+    weight = 40
     identifier = 'categories'
   [[languages.it.menus.main]]
     name = 'Etichette'
     pageRef = '/tags/'
-    weight = 60
+    weight = 50
     identifier = 'tags'
+  [[languages.it.menus.main]]
+    name = 'Camera oscura'
+    pageRef = '/posts/camera_oscura/'
+    weight = 40
+    identifier = 'archive'
 
 [params]
   description = 'è solo nel buio che ritrovo colori mancanti'
