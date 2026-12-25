@@ -1,11 +1,10 @@
 ---
 title: "Come tenere un diario"
-date: "2026-11-15"
+date: "2026-12-25"
 categories: "personale"
 ---
-Scrivo ininterrottamente (la pausa più lunga è durata un mesetto scarso) nel mio diario da quando avevo dodici anni. Per questo motivo quando mi hanno chiesto come iniziare a tenere un diario, sulle prime non sapevo bene come rispondere. Scrivere nel mio diario per me è quasi come respirare, è una delle mie prime reazioni quando ho qualcosa da sviscerare.
+Scrivo ininterrottamente (la pausa più lunga è durata un mesetto scarso) nel mio diario da quando avevo dodici anni. Per questo motivo quando mi hanno chiesto come iniziare a tenere un diario, sulle prime non sapevo bene come rispondere. Scrivere nel mio diario per me è quasi come respirare, è una delle mie prime reazioni quando ho qualcosa da sviscerare. Mi sembra una buona occasione per rifletterci su un po'.
 
-In realtà anche se lo faccio da tanto per me scrivere nel mio diario non è così ovvio. Qui elenco alcune cose di cui a volte mi dimentico, alcune mie opinioni sulla pratica diaristica.
 
 ## Non farti vincolare dall'estetica
 Di tanto in tanto mi piace girare per subreddit di diari. Sono tutti diari bellissimi, pieni di fotine e disegnini. Il mio diario invece è molto malconcio! Ma è quello che funziona per me. Quello su cui mi concentro davvero è quello che c'è scritto, che per me è il cuore pulsante del diario. Poi se non è esteticamente bello o i pensieri non sono organizzati in modo chiaro chissenefrega. 
