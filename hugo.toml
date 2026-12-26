@@ -55,7 +55,6 @@ defaultContentLanguageInSubdir = false
   locale = 'it-IT'
   dateFormat = '2006-01-02'
   mainSections = ['posts']
-  math = true
 
   [params.author]
     name = 'Ines'
@@ -63,6 +62,7 @@ defaultContentLanguageInSubdir = false
   [params.anubis2]
     colortheme = 'auto'
     enablecolorthemeswitcher = true
+    enablemathglobally = true
     customcss = ['css/custom.css']
     enablesummary = true
     readnextposts = 0
@@ -81,7 +81,7 @@ defaultContentLanguageInSubdir = false
         enable = true
         [markup.goldmark.extensions.passthrough.delimiters]
           block = [['\[', '\]'], ['$$', '$$']]
-          inline = [['\(', '\)']]
+          inline = [['\(', '\)'], ['$', '$']]
 
 [minify]
   disableCSS = false
