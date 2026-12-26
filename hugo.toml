@@ -55,6 +55,7 @@ defaultContentLanguageInSubdir = false
   locale = 'it-IT'
   dateFormat = '2006-01-02'
   mainSections = ['posts']
+  math = true
 
   [params.author]
     name = 'Ines'
@@ -68,9 +69,19 @@ defaultContentLanguageInSubdir = false
     socialicons = [
       { id = 'github', url = 'https://github.com/inesdellav/blog' },
     ]
-
-[markup.highlight]
-  style = 'catppuccin-frappe'
+  
+[markup]
+ 
+  [markup.highlight]
+    style = 'catppuccin-frappe'
+    
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [['\[', '\]'], ['$$', '$$']]
+          inline = [['\(', '\)']]
 
 [minify]
   disableCSS = false
