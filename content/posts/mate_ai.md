@@ -4,7 +4,7 @@ date: "2026-11-29"
 description: "idee al vento"
 categories: "matematica"
 ---
-# Rabbia
+## Rabbia
 Quando ho saputo che forse OpenAI aveva (forse) risolto le equazioni di Navier Stokes, ho provato un senso di insofferenza viscerale. Il mio primo pensiero è stato: chissenefrega, la matematica non è per le cose, è per le persone. L'idea che qualcosa di matematico fatto da qualcosa che non fosse una persona potesse essere interessante mi sembrava filisteo, qualcosa che avrebbe potuto pensare solo qualcuno che ritenesse che la matematica fosse solo una questione di risultati, non di quello che si trova strada facendo.
 
 La matematica è un'arte, non una tecnica. O meglio, la matematica ha elementi sia delle arti sia delle tecniche: il processo È il prodotto, perché ciò che la matematica cerca, più che i risultati, sono le loro dimostrazioni.
@@ -20,14 +20,14 @@ Queste ditte che riempiono la comunità matematica di risultati partono infatti 
 Il problema, come ci insegna la matematica, non è partire da presupposti diversi: è non ascoltare chi parte da altri presupposti, non provare a immaginarli. È per questo che parlo di colonizzazione: perché loro stanno cercando di soppiantare con la loro cultura la nostra, senza neppure conoscerla.
 
 ---
-# Ipocrisia e curiosità
+## Ipocrisia e curiosità
 Nel frattempo preparando il saggio ho avuto problemi col blog e (disperata dopo aver cercato su internet, e quando ho chiesto a una persona ha chiesto a deepseek per me) ho chiesto a deepseek, sentendomi ipocrita. Poi ho ripensato al fatto che solo qualche mese fa ero molto più incuriosita e ottimista. All'inizio di quest'anno avevo preparato alcuni esami con Gemini, usandolo per correggere gli esercizi e per farmi spiegare cose che non avevo capito, e complessivamente mi ero trovata bene.
 
 Quello che negli LLM (o meglio *attorno* agli LLM) mi ha fatta passare dalla curiosità al fastidio è stato il fatto di vederli non più come supplemento delle persone, ma come sostituzione. Però le persone che facevano matematica (e si facevano domande simili alle mie) continuavano a esistere: stava a me cercarle
 
 A quel punto mi sono messa a leggere ancora più cose, a discutere con altre persone, in altre parole a lasciarmi un po' attraversare dalle idee di altre persone prima di mettere avanti le mie. Adesso provo a raccontare un po' delle cose che ho scoperto discutendo e leggendo.
 
-## A cosa diamo valore?
+### A cosa diamo valore?
 Ora che le dimostrazioni sono facilmente disponibili (non a basso costo perché comunque gli LLM avanzati che le ottengono costano milioni), il valore di un matematico non si può più misurare col numero di dimostrazioni che produce.
 
 Cosa allora potrebbe portare valore? Una delle tesi che ho sentito di più è che a dare valore non sarà più trovare la dimostrazione giusta, ma dare la definizione giusta. La matematica non sarà più una collezione di teoremi che poi prendono polvere nella vetrinetta (e forse non lo è mai stata davvero), ma un'insieme di teorie che crescono organicamente. È un'argomentazione che trovo molto affascinante, perché alla fine saremo ancora noi persone a decidere in che direzione vogliamo mandare la teoria.
@@ -35,10 +35,10 @@ Cosa allora potrebbe portare valore? Una delle tesi che ho sentito di più è ch
 i fondi dopotutto non venivano dati in base a chi faceva capire meglio le cose, ma a chi le scopriva per primo (https://proofsandprompts.com/2026/10/23/disgusted-by-ai/)
 è in realtà una forma di ipocrisia della comunità matematica (Bessis); in parte anche perchè i matematici che ricevono più fondi di solito sono quelli che scoprono nuovi risultati, non quelli che spiegano meglio concetti già esistenti. (Non è del tutto condiviso neppure tra i matematici stessi se lo scopo della matematica sia comprenderla oppure raggiungere i risultati; non ha così senso rappresentare i matematici come un monolite.) Questa concezione in realtà
 
-### E i nostri vicini?
+#### E i nostri vicini?
 Una fonte di ispirazione potrebbe essere anche a cosa diano valore discipline leggermente diverse dalla nostra: per esempio Matilde Marcolli spiega che in fisica teorica ciò che rende interessante una congettura non è essere rimasta irrisolta per tanto tempo, ma poter collegare aree apparentemente distanti (cosa che in realtà in matematica succede sorprendentemente spesso). Può anche essere un'occasione per metterci in dialogo non solo tra di noi, ma anche con i nostri cugini fisici, informatici, ingegneri, filosofi.
 
-## Il lato sociale della matematica
+### Il lato sociale della matematica
 
 quante volte qualcosa si capisce solo nel dialogo? perché un sacco di dipartimenti di matematica hanno le common room?
 
@@ -51,14 +51,14 @@ Abbracciamo il nostro essere umani, intuitivi, imperfetti e desiderosi di stare 
 
 speranza perché posso essere un centauro (l'aspetto sociale della matematica diventa preponderante, ed è un aspetto su cui sono sempre stata forte); provare anche a sentire e a comprendere la tristezza di chi provava il desiderio di approfondire un'unica area, oppure di arrivare primo a un risultato
 
-## Il lato artistico della matematica
+### Il lato artistico della matematica
 
 
 C'è chi pensa (tra cui anche una parte di me) che un LLM non riuscirà mai a scrivere una dimostrazione bella per lo stesso motivo per cui non riuscirà mai a scrivere un romanzo bello o a dipingere un quadro bello: perché non è una persona e non riuscirà mai a sapere veramente com'è essere una persona. Perché gli manca quell'elemento di imprevedibilità che ogni persona porta con sè, e per sua natura non avrà mai, perché è un modello statistico che si basa sul generare frasi *plausibili*; pretendere di prevedere l'imprevedibile è assurdo.
 
 (Matilde Marcolli: scrivi quel teorema che ti tiene in piedi di notte)
 
-### Le macchine sono uno strumento di espressione delle persone?
+#### Le macchine sono uno strumento di espressione delle persone?
 la matematica come mezzo espressivo
 >I suspect AI will enable the same transformation that samplers and sequencers enabled in music. The technical barrier to grasp frontier concepts will drop, and brave young mathematicians will deploy unorthodox tactics to survey entire new continents at a pace that will mystify their elders.
 >
@@ -74,24 +74,24 @@ un'ipotesi che ho sempre rifiutato: ma se fosse vera?
 di sicuro la tecnologia è uno specchio delle persone, come ci insegnano i Kraftwerk ma anche Krista Tippett (è un buon argomento per un post a parte)
 di sicuro Goedel, Escher, Bach: penso, dunque non ho accesso al livello a cui calcolo (ancora adesso per fare i calcoli gli LLM scrivono programmi in Python che facciano i conti per loro)
 
-## Effettivamente sono più potente
+### Effettivamente sono più potente
 Questa riflessione sui chatbot e sulle loro potenzialità mi ha ispirata a riprenderli in mano, stavolta con meno senso di colpa e più curiosità.
 le mie nuove esperienze con i chatbot mentre preparo il seminario
 (magari qui ci può stare la cit di Bessis)
 
-## Cosa succederà ai matematici a inizio carriera?
+### Cosa succederà ai matematici a inizio carriera?
 Questa purtroppo è una domanda a cui personalmente non ho trovato nessuna risposta. Non penso di dover essere io a trovarla, visto che sono addirittura prima dell'inizio della carriera (e potrei non iniziarla neppure). Ma è un'enorme argomento di dibattito, per quanto vago. Mi capita di parlare abbastanza spesso di matematica e AI con i miei amici che vorrebbero fare ricerca, e nelle loro risposte sento molta incertezza. Non esattamente fatalismo, però; più una frustrazione di non capire.
 
-## il problema dell'attribuzione e delle mancate interazioni
+### il problema dell'attribuzione e delle mancate interazioni
 (vedi tu se inserirlo o meno)
 Avremmo bisogno di connettere le persone ma l'AI le disconnette (togliendo l'attribuzione, ma togliendo anche il bisogno di confrontarsi con le idee degli altri)
 le mancate interazioni sono un problema perché la matematica è anche kairos
 
-## I problemi matematici sono una risorsa rinnovabile?
+### I problemi matematici sono una risorsa rinnovabile?
 Per Terence Tao no, per Matilde Marcolli sì (se non ricordo male)
 
 
-# Fede nel dialogo
+## Fede nel dialogo
 Sapevo già che la comunità matematica non è un monolite, ma immergermi in tutte queste opinioni diverse per me è un'esperienza molto arricchente. C'è grande rispetto (la grande maggioranza delle volte) in queste discussioni, per quanto le opinioni possano essere diverse. 
 
 È arricchente poter discutere con i miei amici e le mie amiche, che sono in una situazione simile alla mia. È arricchente discutere con i dottorandi, che sono poco più avanti di noi nel percorso matematico e rappresentano anche i noi stessi di un futuro vicino. È stranamente rassicurante e inquietante allo stesso tempo vedere che i professori hanno dubbi e incertezze molto simili ai nostri. È galvanizzante vedere che matematici di tutto il mondo, anche famosissimi e realizzatissimi, stanno provando a rispondere alle nostre stesse domande.
@@ -120,9 +120,9 @@ una prospettiva c'è se teniamo bene a mente che sono le persone al centro e non
 
 ma più che altro è conveniente che ci sia un umano che si prenda la responsabilità legale, come spiega Cory Doctorow
 
-# Chi ci ascolta?
+## Chi ci ascolta?
 
-## Le ditte (in mancanza di un termine migliore)
+### Le ditte (in mancanza di un termine migliore)
 nel mondo della matematica sono entrate le ditte (cosa vuol dire "le ditte"? OpenAi e Anthropic, che vogliono fare pubblicità ai loro modelli): vogliono renderci centauri o centauri inversi? (*chi* vuole renderci così)?
 
 anche se OpenAI e Claude != Axiom Math e cose del genere; i secondi mi sembra lo facciano meno per motivi pubblicitari
@@ -147,7 +147,7 @@ un po' perché la matematica è una materia da geni e se il chatbot fa matematic
 
 una colonizzazione della matematica? (Yujin)
 
-## Il dibattito pubblico
+### Il dibattito pubblico
 ma allora cosa traspare nel pubblico di questa nostra discussione, o forse braccio di ferro? ben poco
 
 l'associazione culturale (tossica) tra matematica e genio è ciò che avvicina le ditte di chatbot alla matematica (come modo per mettere in mostra le loro capacità) e allo stesso tempo è ciò che allontana le persone da essa; non saprei spiegarlo meglio, ma non mi sembra una coincidenza.
@@ -160,6 +160,6 @@ già che ci sono mi sono messa a leggere un po' di commenti su internet fatti da
 
 in generale però ho visto due squadre nettamente divise tra ottimismo e pessimismo. È un grosso peccato, perché mi sembra che tutti abbiano un po' di ragione in realtà, ma soprattutto che le cose interessanti siano nel messo: come trasmettere quindi questo dibattito così ricco fuori dalla comunità matematica? (Forse sono io che devo iniziare a leggere di più Quanta Magazine, o a girare un po' di più gli articoli di Quanta alla gente che conosco.) Questo personalmente mi porta a concludere che è un momento enorme per la divulgazione matematica, ma anche per la divulgazione della *cultura* matematica, intesa come convenzione della comunità matematica, come racconto della vita dei matematici.
 
-# Come mi sento ora?
+## Come mi sento ora?
 Alla fine di questa cavalcata (che continua ancora: questo post viene aggiornato) provo una gamma di emozioni. C'è ancora rabbia per tutto quello che diciamo senza essere ascoltati; però c'è anche speranza, anche desiderio di parlarne, anche curiosità di scoprire cos'altro ci aspetta nella matematica.
 Non vorrei essere classificata nè come pessimista nè come ottimista: ho simpatia per il pessimismo (che onestamente sento leggermente più vicino a me) e molta curiosità per l'ottimismo, proprio perché mi è più lontano. Anche se in realtà forse una componente di fondo di ottimismo c'è, se non altro nella fiducia che queste mie parole ti abbiano fatto pensare.
